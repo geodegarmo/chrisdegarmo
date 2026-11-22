@@ -9,12 +9,13 @@
 
 
 **Key Results:**
-- Mapped massive and destructive landslide at wash creek (35.45, -82.68) with a total of 19,226 m² affected area
+- Mapped massive and destructive landslide at wash creek (35.45, -82.68) with a total of 19,226 m² affected area ((reach out for landslide drone video)
+- Created a 3d mesh using Guassian Splat
 - Quantified vegetation health changes using VV-VH radar vegetation index
-- Developed interactive Earth Engine applications for damage visualization
+- Developed interactive Earth Engine applications for damage visualization 
 
-<a href='https://ee-degarmocjd.projects.earthengine.app/view/vegetationhealths1-s2'>Interactive Vegetation Health Application</a> | 
-<a href='https://sooners-my.sharepoint.com/:v:/r/personal/christopher_j_degarmo-1_ou_edu/Documents/Attachments/MappedLandslide_withDEMS2.mp4?csf=1&web=1&e=LYjyLx](https://sooners-my.sharepoint.com/:v:/g/personal/christopher_j_degarmo-1_ou_edu/IQDQ5ncrgtKWSKr5JpJcrY71AbMIDDYavs6012pKH7ArIvM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=S14nZJ'>Landslide Drone Survey Video</a>
+<a href='https://ee-degarmocjd.projects.earthengine.app/view/vegetationhealths1-s2'>Interactive Vegetation Health Application</a>
+
 
 **Technologies:** Google Earth Engine, Python, ArcGIS Pro, sUAS Mapping
 
@@ -39,7 +40,7 @@ First comprehensive application of SAR coherence change detection to a major inl
 **Comprehensive Damage Assessment:**
 - Processed 8.7M pixels at 10m resolution covering Western NC's hurricane-affected region
 - Detected surface changes across 19.3% of study area (1.7M pixels) with significant coherence loss
-- Mapped individual landslide at (35.45, -82.68) with 19,226 m² affected area using integrated InSAR-optical analysis
+- Mapped individual landslide at (35.45, -82.68) with 19,226 m² affected area using UAS optical analysis
 - Quantified vegetation health changes using VV-VH radar vegetation index for ecosystem impact assessment
 - Validated 8.8% of study area as statistically significant change using Getis-Ord Gi* and Local Moran's I spatial statistics
 
@@ -53,7 +54,6 @@ First comprehensive application of SAR coherence change detection to a major inl
 - Documented 3-phase recovery pattern: immediate impact (coherence 0.338) → early recovery (0.474) → late recovery (0.519)
 - Measured rapid initial recovery rate of +0.136 coherence units over 24 days
 - Established ~60-day timeline to near-baseline conditions
-- Final interferogram (Dec 2-26) achieved 0.624 coherence, exceeding pre-hurricane baseline
 
 **Operational Impact:**
 - Developed reproducible methodology applicable to other disaster events and geographic regions
@@ -96,7 +96,7 @@ Developed PyTorch-based deep learning models for automated wildfire detection fr
 
 
 
-Building an operational 2-meter resolution land cover pipeline for continental-scale processing using Sentinel-2 imagery and super-resolution techniques. Designed for efficient processing of large geographic areas with DASK and cloud computing.
+Building an operational 2.5-meter resolution land cover pipeline for continental-scale processing using Sentinel-2 imagery and super-resolution techniques. Designed for efficient processing of large geographic areas with DASK and cloud computing.
 
 **Key Features:**
 - 2m resolution output from 10m Sentinel-2 input
@@ -104,7 +104,7 @@ Building an operational 2-meter resolution land cover pipeline for continental-s
 - AWS integration for large-scale deployment
 
 
-**Technologies:** Python, PyTOrch, DASK, AWS, Sentinel-2, GDAL, Rasterio, NAID Imagery
+**Technologies:** Python, PyTorch, DASK, AWS, Sentinel-2, GDAL, Rasterio, NAID Imagery
 
 ---
 
