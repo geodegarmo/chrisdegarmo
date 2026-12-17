@@ -1,0 +1,6 @@
+# Shaded areas for the Home page map. file: GeoJSON under assets/data/.
+# project: slug of a file in _projects/.
+
+- name: Global soils mapping (Maxar)
+  file: /assets/data/global-soils-coverage.geojson   # Natural Earth 110m countries, same selection as the project's coverage map
+  project: global-soils-usda30m

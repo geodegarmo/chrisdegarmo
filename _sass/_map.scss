@@ -160,6 +160,105 @@
   .maplibregl-cooperative-gesture-screen {
     font-family: $font-sans;
   }
+
+  // Popup for shaded areas (same specificity trick as the attribution)
+  .maplibregl-popup.map-popup .maplibregl-popup-content {
+    padding: 12px 30px 12px 14px;
+    border: 1px solid $border-strong;
+    border-radius: 8px;
+    background: $surface;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
+    color: $text;
+    font-family: $font-sans;
+    font-size: .9rem;
+    line-height: 1.4;
+
+    a {
+      color: $teal;   // teal on surface 4.55: passes AA
+    }
+  }
+
+  .maplibregl-popup.map-popup .maplibregl-popup-tip {
+    display: none;
+  }
+
+  .maplibregl-popup.map-popup .maplibregl-popup-close-button {
+    top: 4px;
+    right: 6px;
+    color: $muted;
+    font-size: 1.1rem;
+
+    &:hover {
+      background: transparent;
+      color: $yellow;
+    }
+  }
+}
+
+.map-popup-kicker {
+  display: block;
+  margin-bottom: 4px;
+  color: $muted;
+  font-family: $font-mono;
+  font-size: .7rem;
+}
+
+// Legend over the bottom-left of the map, shown once the map is ready
+.map-legend {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px solid $border-strong;
+  border-radius: 8px;
+  background: rgba($bg, .9);
+  color: $text;
+  font-family: $font-mono;
+  font-size: .72rem;
+  list-style: none;
+
+  li,
+  a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  a {
+    color: $text;
+    text-decoration: none;
+
+    &:hover {
+      color: $yellow;
+    }
+  }
+}
+
+.project-map:not(.is-ready) + .map-legend {
+  display: none;
+}
+
+.legend-pin {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: $yellow;
+  box-shadow: 0 0 0 2px rgba($teal, .7);
+}
+
+.legend-area {
+  flex: none;
+  width: 14px;
+  height: 10px;
+  border: 1px solid $green;
+  border-radius: 2px;
+  background: rgba($teal, .45);
 }
 
 // Text list under the map (also the fallback when the map cannot load)

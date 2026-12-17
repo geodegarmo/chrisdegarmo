@@ -58,7 +58,17 @@ summary: >-
     <div class="section-head">
       <h2 id="map-title">Project locations</h2>
     </div>
-    <p class="section-intro">Study areas from four projects. Select a pin to open the project.</p>
+    {%- assign map_slugs = '' -%}
+    {%- for pin in site.data.map_pins -%}{%- assign map_slugs = map_slugs | append: pin.project | append: '|' -%}{%- endfor -%}
+    {%- for area in site.data.map_areas -%}{%- assign map_slugs = map_slugs | append: area.project | append: '|' -%}{%- endfor -%}
+    {%- assign map_count = map_slugs | split: '|' | uniq | size %}
+    <p class="section-intro">Study areas from {{ map_count }} projects. Select a pin or a shaded area to open the project.</p>
+    {%- capture areas_json -%}
+    [{%- for area in site.data.map_areas -%}
+      {%- assign proj = site.projects | where: 'slug', area.project | first -%}
+      {"name": {{ area.name | jsonify }}, "data": {{ area.file | relative_url | jsonify }}, "url": {{ proj.url | relative_url | jsonify }}, "title": {{ proj.title | jsonify }}}{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}]
+    {%- endcapture %}
     {%- capture pins_json -%}
     [{%- for pin in site.data.map_pins -%}
       {%- assign proj = site.projects | where: 'slug', pin.project | first -%}
@@ -69,7 +79,15 @@ summary: >-
       <div id="project-map" class="project-map" role="region" aria-label="Map of project locations">
         <p class="map-status mono" data-map-status>Map loads when visible</p>
       </div>
+      <ul class="map-legend" aria-label="Map legend">
+        <li><span class="legend-pin" aria-hidden="true"></span>Study area</li>
+        {%- for area in site.data.map_areas %}
+        {%- assign proj = site.projects | where: 'slug', area.project | first %}
+        <li><a href="{{ proj.url | relative_url }}"><span class="legend-area" aria-hidden="true"></span>{{ area.name }}</a></li>
+        {%- endfor %}
+      </ul>
       <script type="application/json" id="map-pins">{{ pins_json }}</script>
+      <script type="application/json" id="map-areas">{{ areas_json }}</script>
     </div>
     <ul class="map-list">
       {%- for pin in site.data.map_pins %}
@@ -77,6 +95,14 @@ summary: >-
       <li>
         <span class="map-list-coords mono">{{ pin.lat | abs }}° {% if pin.lat < 0 %}S{% else %}N{% endif %}, {{ pin.lon | abs }}° {% if pin.lon < 0 %}W{% else %}E{% endif %}</span>
         <span class="map-list-name">{{ pin.name }}</span>
+        <a href="{{ proj.url | relative_url }}">{{ proj.title | escape }}</a>
+      </li>
+      {%- endfor %}
+      {%- for area in site.data.map_areas %}
+      {%- assign proj = site.projects | where: 'slug', area.project | first %}
+      <li>
+        <span class="map-list-coords mono">Shaded area on the map</span>
+        <span class="map-list-name">{{ area.name }}</span>
         <a href="{{ proj.url | relative_url }}">{{ proj.title | escape }}</a>
       </li>
       {%- endfor %}

@@ -103,6 +103,6 @@ credentials:
   - name: FAA Part 107 Remote Pilot Certificate
     status: ""
   - name: GISP
-    status: Exam scheduled for January 2027
+    status: Exam scheduled for June 2027
   - name: Safe Software FME Certified Professional
     status: In progress

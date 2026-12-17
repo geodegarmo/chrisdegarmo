@@ -4,5 +4,5 @@
 - **Atlas Desk:** released a free, open-source desktop GIS with imagery AI and live OSINT feeds for the #30DayMapChallenge
 - **CVPR 2026 BRIGHT Challenge:** instance-level building damage mapping with RGB + SAR fusion
 - **EY AI & Data Challenge 2026:** machine learning water quality prediction for South Africa's Eastern Cape, with a top-ten leaderboard submission
-- **Credentials:** M.S. Geospatial Technologies (University of Oklahoma, Dec 2025), FAA Part 107 Remote Pilot, GISP exam scheduled January 2027, FME training underway
+- **Credentials:** M.S. Geospatial Technologies (University of Oklahoma, Dec 2025), FAA Part 107 Remote Pilot, GISP exam scheduled June 2027, FME training underway
 - **Community:** Treasurer, GPN Carolina Chapter; co-leading an AI-in-GIS readiness workshop for North Carolina government GIS programs

@@ -20,3 +20,8 @@
   lat: 35.45   # Wash Creek landslide, from the project text
   lon: -82.68
   project: helene-sar-coherence
+
+- name: Sea Island, Georgia
+  lat: 31.20   # approximate: Sea Island, Glynn County, GA
+  lon: -81.33
+  project: sea-island-coastal-lidar

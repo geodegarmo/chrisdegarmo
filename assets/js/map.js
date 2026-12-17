@@ -18,7 +18,21 @@
   } catch (e) {
     return;
   }
-  if (!pins.length) return;
+  // Optional shaded areas (GeoJSON footprints of multi-region projects)
+  var areas = [];
+  var areasEl = document.getElementById('map-areas');
+  if (areasEl) {
+    try {
+      areas = JSON.parse(areasEl.textContent);
+    } catch (e) {
+      areas = [];
+    }
+  }
+  if (!pins.length && !areas.length) return;
+
+  // Viridis accents, matching _tokens.scss
+  var TEAL = '#21918c';
+  var GREEN = '#5ec962';
 
   function setStatus(text) {
     if (status) status.textContent = text;
@@ -42,19 +56,64 @@
     });
   }
 
-  function build() {
-    var lons = pins.map(function (p) { return p.lon; });
-    var lats = pins.map(function (p) { return p.lat; });
-    var bounds = [
-      [Math.min.apply(null, lons), Math.min.apply(null, lats)],
-      [Math.max.apply(null, lons), Math.max.apply(null, lats)]
-    ];
+  function firstSymbolLayer(map) {
+    var layers = map.getStyle().layers || [];
+    for (var i = 0; i < layers.length; i++) {
+      if (layers[i].type === 'symbol') return layers[i].id;
+    }
+    return undefined;
+  }
 
-    var map = new maplibregl.Map({
+  function addArea(map, area, i) {
+    var id = 'area-' + i;
+    var before = firstSymbolLayer(map);   // keep basemap place names on top
+    map.addSource(id, {
+      type: 'geojson',
+      data: new URL(area.data, window.location.href).href,
+      attribution: 'Shaded areas: Natural Earth'
+    });
+    map.addLayer({
+      id: id + '-fill',
+      type: 'fill',
+      source: id,
+      paint: { 'fill-color': TEAL, 'fill-opacity': 0.22 }
+    }, before);
+    map.addLayer({
+      id: id + '-line',
+      type: 'line',
+      source: id,
+      paint: { 'line-color': GREEN, 'line-width': 0.8, 'line-opacity': 0.55 }
+    }, before);
+
+    map.on('mouseenter', id + '-fill', function () {
+      map.getCanvas().style.cursor = 'pointer';
+      map.setPaintProperty(id + '-fill', 'fill-opacity', 0.34);
+    });
+    map.on('mouseleave', id + '-fill', function () {
+      map.getCanvas().style.cursor = '';
+      map.setPaintProperty(id + '-fill', 'fill-opacity', 0.22);
+    });
+    map.on('click', id + '-fill', function (e) {
+      var box = document.createElement('div');
+      var kicker = document.createElement('span');
+      kicker.className = 'map-popup-kicker';
+      kicker.textContent = area.name;
+      var link = document.createElement('a');
+      link.href = area.url;
+      link.textContent = area.title;
+      box.appendChild(kicker);
+      box.appendChild(link);
+      new maplibregl.Popup({ className: 'map-popup', maxWidth: '260px' })
+        .setLngLat(e.lngLat)
+        .setDOMContent(box)
+        .addTo(map);
+    });
+  }
+
+  function build() {
+    var options = {
       container: container,
       style: STYLE_URL,
-      bounds: bounds,
-      fitBoundsOptions: { padding: { top: 60, bottom: 60, left: 60, right: 60 } },
       maxZoom: 12,
       minZoom: 0.5,
       dragRotate: false,
@@ -62,7 +121,21 @@
       touchPitch: false,
       cooperativeGestures: true,
       attributionControl: { compact: true }
-    });
+    };
+    if (pins.length) {
+      var lons = pins.map(function (p) { return p.lon; });
+      var lats = pins.map(function (p) { return p.lat; });
+      options.bounds = [
+        [Math.min.apply(null, lons), Math.min.apply(null, lats)],
+        [Math.max.apply(null, lons), Math.max.apply(null, lats)]
+      ];
+      options.fitBoundsOptions = { padding: { top: 60, bottom: 60, left: 60, right: 60 } };
+    } else {
+      options.center = [0, 20];
+      options.zoom = 1;
+    }
+
+    var map = new maplibregl.Map(options);
     map.touchZoomRotate.disableRotation();
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
 
@@ -86,6 +159,13 @@
     });
 
     map.once('load', function () {
+      areas.forEach(function (area, i) {
+        try {
+          addArea(map, area, i);
+        } catch (err) {
+          // a missing footprint should not take the pins down with it
+        }
+      });
       container.classList.add('is-ready');
     });
     map.on('error', function (e) {
