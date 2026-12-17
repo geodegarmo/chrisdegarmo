@@ -9,6 +9,7 @@
 - **Atlas Desk:** released a free, open-source desktop and web GIS for the #30DayMapChallenge
 - **Sea Island, GA:** drone LiDAR survey of coastal erosion (DJI M300 + L1, RTK ground control)
 - **CVPR 2026 BRIGHT Challenge:** instance-level building damage mapping with RGB + SAR fusion
+- **EY AI & Data Challenge 2026:** machine learning water quality prediction for South Africa's Eastern Cape, with a top-ten leaderboard submission
 - **Credentials:** M.S. Geospatial Technologies (University of Oklahoma, Dec 2025), FAA Part 107 Remote Pilot, GISP exam scheduled January 2027, FME training underway
 - **Community:** Treasurer, GPN Carolina Chapter; co-leading an AI-in-GIS readiness workshop for North Carolina government GIS programs
 
@@ -123,10 +124,9 @@ Production and QC of Topographic Data Store (TDS) vector data, with a focus on a
 - **Feature-creation add-in (C#):** ribbon tool that automates building a common feature type
 - **Arcade attribute rules:** geodesic-area validation that classifies water bodies by size thresholds
 - **Offline specification browser:** Python terminal app for searching the TDS extraction guide in air-gapped environments
-- **Specification search (RAG):** pgvector retrieval over the specification corpus for fast answers to attribution questions
 - Evaluated ArcGIS Pro's GeoAI embeddings tools for automated QC
 
-**Technologies:** ArcGIS Pro SDK, C#, .NET, Arcade, ArcPy, Python, PostgreSQL/pgvector
+**Technologies:** ArcGIS Pro SDK, C#, .NET, Arcade, ArcPy, Python
 
 ---
 
@@ -139,6 +139,19 @@ Entered the BRIGHT challenge (CVPR 2026 workshop) for all-weather, instance-leve
 - Custom data loading and model changes for multimodal (optical + SAR) input
 
 **Technologies:** PyTorch, Mask R-CNN, SAR/optical fusion, Python
+
+---
+
+### Water Quality Prediction: EY AI & Data Challenge 2026
+**Competition Entry | Optimizing Clean Water Supply**
+
+Built a machine learning model to predict river water quality (alkalinity, conductance and phosphorus) at sampling sites across South Africa's Eastern Cape, reaching a top-ten leaderboard submission.
+
+- Mosaicked Copernicus DEM tiles and ran a full hydrological workflow (fill, flow direction, flow accumulation, stream extraction, basin delineation and slope) with ArcPy and GDAL
+- Used watershed delineation and terrain analysis to give each sampling site its upstream landscape context
+- Acquired, cleaned and integrated in-situ water chemistry and environmental data from multiple public sources into a single training dataset
+
+**Technologies:** Python, machine learning, ArcPy (Spatial Analyst), GDAL, Copernicus DEM
 
 ---
 
