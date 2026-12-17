@@ -7,7 +7,7 @@
   project: landslide-insar-nepal-tibet
 
 - name: Pisgah National Forest, NC
-  lat: 36.11   # center of the project box on Map 1 (Mitchell Co., NC/TN line)
+  lat: 36.11   # center of the project box on the overview map (Mitchell Co., NC/TN line)
   lon: -82.30
   project: pisgah-helene-fuels
 

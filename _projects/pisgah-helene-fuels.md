@@ -38,21 +38,21 @@ Hurricane Helene left large areas of blowdown across the Pisgah National Forest,
 <summary><b>More maps from this series</b></summary>
 <br>
 <a href="images/pisgah/map01_overview.jpg"><img src="images/pisgah/map01_overview.jpg"/></a>
-<p><i>Map 1. Project area, terrain and road access</i></p>
+<p><i>Project area, terrain and road access</i></p>
 <a href="images/pisgah/map03_operability.jpg"><img src="images/pisgah/map03_operability.jpg"/></a>
-<p><i>Map 3. Terrain and operability: slope classes from the 2018 lidar DEM</i></p>
+<p><i>Terrain and operability: slope classes from the 2018 lidar DEM</i></p>
 <a href="images/pisgah/map04_demchange.jpg"><img src="images/pisgah/map04_demchange.jpg"/></a>
-<p><i>Map 4. Terrain change since 2018: 2025 post-Helene lidar DEM minus 2018</i></p>
+<p><i>Terrain change since 2018: 2025 post-Helene lidar DEM minus 2018</i></p>
 <a href="images/pisgah/map05_summer2026.jpg"><img src="images/pisgah/map05_summer2026.jpg"/></a>
-<p><i>Map 5. Change during summer 2026: Sentinel-2 dNBR and NISAR L-band HV change, with areas where both sensors agree</i></p>
+<p><i>Change during summer 2026: Sentinel-2 dNBR and NISAR L-band HV change, with areas where both sensors agree</i></p>
 <a href="images/pisgah/map06_hazards.jpg"><img src="images/pisgah/map06_hazards.jpg"/></a>
-<p><i>Map 6. Slides, scour and terrain change from USGS and NCGS landslide inventories and lidar</i></p>
+<p><i>Slides, scour and terrain change from USGS and NCGS landslide inventories and lidar</i></p>
 <a href="images/pisgah/map07_atview.jpg"><img src="images/pisgah/map07_atview.jpg"/></a>
-<p><i>Map 7. Appalachian Trail visibility: cumulative viewshed from observer points along the trail</i></p>
+<p><i>Appalachian Trail visibility: cumulative viewshed from observer points along the trail</i></p>
 <a href="images/pisgah/map08_chm.jpg"><img src="images/pisgah/map08_chm.jpg"/></a>
-<p><i>Map 8. Pre-Helene canopy height from 2017 lidar, the baseline for measuring canopy loss</i></p>
+<p><i>Pre-Helene canopy height from 2017 lidar, the baseline for measuring canopy loss</i></p>
 <a href="images/pisgah/map10_thermal.jpg"><img src="images/pisgah/map10_thermal.jpg"/></a>
-<p><i>Map 10. Surface heating over blowdown: Landsat midday surface temperature relative to intact forest</i></p>
+<p><i>Surface heating over blowdown: Landsat midday surface temperature relative to intact forest</i></p>
 </details>
 
 **Related work, ML landcover training-data pilot (Grandfather Ranger District):**
