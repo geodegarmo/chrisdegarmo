@@ -25,3 +25,8 @@
   lat: 31.20   # approximate: Sea Island, Glynn County, GA
   lon: -81.33
   project: sea-island-coastal-lidar
+
+- name: San Francisco, CA
+  lat: 37.77   # San Francisco Bay Area, the example RGB composite on the project page
+  lon: -122.42
+  project: global-rgb-composites
