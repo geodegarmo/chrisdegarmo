@@ -6,8 +6,7 @@
 - **Geospatial Analyst, GeoOwl:** Topographic Data Store (TDS) production and QC, building C# ArcGIS Pro add-ins and validation tooling
 - **Nepal-Tibet landslide InSAR:** coherence-based landslide detection with Sentinel-1 and NISAR, tied into NASA LHASA; two short papers in preparation
 - **Pisgah National Forest:** 11-map Hurricane Helene blowdown and hazardous fuels analysis (lidar, Sentinel-2, Landsat thermal, NISAR, LANDFIRE) plus an ML landcover training-data pilot
-- **Atlas Desk:** released a free, open-source desktop and web GIS for the #30DayMapChallenge
-- **Sea Island, GA:** drone LiDAR survey of coastal erosion (DJI M300 + L1, RTK ground control)
+- **Atlas Desk:** released a free, open-source desktop GIS with imagery AI and live OSINT feeds for the #30DayMapChallenge
 - **CVPR 2026 BRIGHT Challenge:** instance-level building damage mapping with RGB + SAR fusion
 - **EY AI & Data Challenge 2026:** machine learning water quality prediction for South Africa's Eastern Cape, with a top-ten leaderboard submission
 - **Credentials:** M.S. Geospatial Technologies (University of Oklahoma, Dec 2025), FAA Part 107 Remote Pilot, GISP exam scheduled January 2027, FME training underway
@@ -114,36 +113,30 @@ Hurricane Helene left large areas of blowdown across the Pisgah National Forest,
 
 ---
 
-### Atlas Desk: Open-Source Lightweight GIS
-**GeoGarmeux Spatial Industries | Released November 2026 (#30DayMapChallenge)**
+### Atlas Desk: Open-Source Desktop GIS
+**GeoGarmeux Spatial Industries | Version 1.4 released November 2026 (#30DayMapChallenge)**
 
-<!-- Add screenshot here, e.g. <img src="images/atlas_desk.png"/> and a link to the GitHub repo -->
+<a href='https://github.com/geogarmeux-spatial-industries/atlas-desk'>View on GitHub</a>
 
-A free, lightweight GIS with a familiar ArcGIS Pro-style layout, available as a web app and a native macOS desktop build. Released as open-source software on GitHub as my #30DayMapChallenge contribution.
+A free, open-source desktop GIS for analysts, with a familiar ribbon-and-panes layout, geoprocessing, satellite imagery AI and live open-source intelligence feeds, all running locally. Builds for macOS, Windows and Linux, plus a browser version. Licensed under the GNU AGPL-3.0.
 
-**Features:**
+**GIS:**
 
-- ArcGIS Pro-style interface (contents pane, map view, ribbon-style tools)
-- Built-in 3D Globe window
-- Layer support ported from the open-source Akashic project
-- Roadmap: File Geodatabase (.gdb) reading and AI object detection (ships, trains, vehicles, aircraft) using imagery embeddings
+- Opens GeoJSON, TopoJSON, shapefiles, GeoPackage, File Geodatabase (.gdb), KML, GPX and CSV, reprojecting to WGS84 on load
+- 22 geoprocessing tools (Buffer, Clip, Intersect, Dissolve, Near, Thiessen Polygons, Summarize Within and more) with geodesic distances and areas
+- Symbology, attribute tables, identify, measurement, projects, and export to GeoJSON, CSV and PNG
 
-**Technologies:** JavaScript/TypeScript, web mapping, macOS desktop packaging, GitHub Pages
+**Imagery AI:**
 
----
+- Opens GeoTIFF/COG, JPEG 2000, NITF and ERDAS IMG through GDAL
+- Detect Objects finds planes, ships, vehicles and 12 other classes with an oriented-bounding-box detector (YOLO11); Find Similar ranks detections by embedding similarity
 
-### Coastal Erosion Survey with Drone LiDAR: Sea Island, Georgia
-**sUAS Survey | Analysis in Progress**
+**Live feeds and OSINT:**
 
-<!-- Add point cloud or DEM-of-difference image here -->
+- Aircraft (ADS-B) and ships (AIS), USGS earthquakes, NASA FIRMS fires, GDACS alerts, GDELT events, satellites positioned with SGP4, weather radar, and about 35,000 power plants worldwide
+- Photo geolocation from EXIF, with confidence and reasoning linked to map features as evidence
 
-Flew a drone LiDAR survey along the coastline near Sea Island, GA to measure shoreline and dune erosion.
-
-- DJI Matrice 300 RTK with a Zenmuse L1 LiDAR sensor
-- Ground control points collected with a Carlson BRx7 GNSS receiver for survey-grade accuracy
-- Point cloud processing and erosion analysis in ArcGIS Pro
-
-**Technologies:** DJI M300 RTK, Zenmuse L1, Carlson BRx7 GNSS, ArcGIS Pro, FAA Part 107 operations
+**Technologies:** Electron, MapLibre GL JS, Turf.js, GDAL (gdal3.js), ONNX Runtime, YOLO11, Python, GitHub Actions
 
 ---
 
