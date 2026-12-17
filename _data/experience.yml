@@ -60,6 +60,7 @@ roles:
     location: Saint Louis, MO (Remote)
     start: Oct 2021
     end: Jun 2023
+    projects: [global-soils-usda30m]
     description: |
       - Extracted and attributed vector features from satellite and aerial imagery for the Janus Geography program, then performed QA/QC on vector and raster deliverables in ArcGIS and ERDAS Imagine.
       - Applied USCS/USDA soil and land cover classification to Sentinel-2 A/B/C 10 m imagery for soils, terrain and land cover analysis.

@@ -165,6 +165,71 @@
   }
 }
 
+// Processing workflow: a numbered vertical pipeline (<ol class="flow">)
+
+.prose .flow {
+  counter-reset: flow;
+  margin: 1.25rem 0 1.75rem;
+  padding-left: 0;
+  list-style: none;
+
+  li {
+    position: relative;
+    margin: 0;
+    padding: 0 0 22px 52px;
+    counter-increment: flow;
+
+    &::before {
+      content: counter(flow);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 34px;
+      height: 34px;
+      border: 2px solid $teal;
+      border-radius: 50%;
+      background: $surface;   // teal on surface 4.55: passes AA
+      color: $teal;
+      font-family: $font-mono;
+      font-size: .85rem;
+      font-weight: 600;
+      line-height: 30px;
+      text-align: center;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 16px;
+      top: 38px;
+      bottom: 4px;
+      width: 2px;
+      background: $border-strong;
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+
+      &::after {
+        display: none;
+      }
+    }
+  }
+
+  .flow-title {
+    display: block;
+    padding-top: 4px;
+    color: #fff;
+    font-weight: 600;
+  }
+
+  .flow-desc {
+    display: block;
+    color: $muted;
+    font-size: .95rem;
+  }
+}
+
 .highlights {
   ul {
     padding-left: 0;

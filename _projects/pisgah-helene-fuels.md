@@ -2,7 +2,7 @@
 title: "Post-Helene Blowdown and Hazardous Fuels Analysis: Pisgah National Forest"
 subtitle: "Analysis and Cartography | December 2026"
 date: 2026-12-01  # December 2026
-tags: [Lidar, SAR/InSAR, Machine Learning, Disaster Response]
+tags: [Lidar, SAR/InSAR, Machine Learning, Disaster Response, "Land Cover & Soils"]
 thumbnail: images/thumbs/pisgah-helene-fuels.jpg
 image: images/pisgah/map02_helene.jpg  # social preview image
 summary: "An 11-map Hurricane Helene blowdown and hazardous fuels analysis combining lidar, Sentinel-2, Landsat thermal, NISAR and LANDFIRE data."
