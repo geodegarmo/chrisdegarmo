@@ -40,8 +40,6 @@ Building a coherence-based landslide detection product, starting with the 26 Aug
 <br>
 <a href="images/landslide/layout2_digitized_reference_polygons.jpg"><img src="images/landslide/layout2_digitized_reference_polygons.jpg"/></a>
 <p><i>Reference polygons for scoring the coherence-change product: 11 hand-digitized and 66 automated polygons on PlanetScope imagery</i></p>
-<a href="images/landslide/fig05_cohchange_s1_nisar.jpg"><img src="images/landslide/fig05_cohchange_s1_nisar.jpg"/></a>
-<p><i>Pre-event baseline, co-event and coherence change for Sentinel-1 (top) and NISAR (bottom) across the Langtang region</i></p>
 </details>
 
 **Approach:**
