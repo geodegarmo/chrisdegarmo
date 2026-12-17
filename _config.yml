@@ -4,6 +4,7 @@ description: >-
   Turning satellite, radar and lidar data into maps and tools for disaster response, forest recovery and hazard monitoring.
 logo: images/headshot.jpeg
 lang: en-US
+url: https://geodegarmo.github.io   # used for canonical and social-share links; baseurl (/chrisdegarmo) is set by GitHub Pages
 google_analytics: G-MVCNJ94SFY
 
 # Contact links (used in the hero, the footer and the SEO tag)
