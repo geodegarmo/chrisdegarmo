@@ -3,10 +3,14 @@ title: "Coastal Erosion LiDAR Survey: Sea Island, Georgia"
 subtitle: "Data Collection and Processing | December 2026"
 date: 2026-12-01  # December 2026
 tags: [Lidar]
-thumbnail:  # no image yet: the card shows a generated placeholder
+thumbnail: images/thumbs/sea-island-coastal-lidar.jpg
+image: images/sea-island/field_setup.jpg  # social preview image
 summary: "Drone lidar data collection and processing for a coastal erosion survey at Sea Island, Georgia."
 featured: false
 ---
+
+<a href="images/sea-island/field_setup.jpg"><img src="images/sea-island/field_setup.jpg"/></a>
+*Carlson BRx7 GNSS receiver set up on a tripod, with the DJI M300 and L1 staged for flight behind the dunes*
 
 Drone lidar survey of the shoreline at Sea Island, Georgia, for coastal erosion. This project covers data collection and processing.
 
@@ -15,3 +19,6 @@ Drone lidar survey of the shoreline at Sea Island, Georgia, for coastal erosion.
 - Processed the collected lidar data
 
 **Technologies:** DJI M300, L1 LiDAR, Carlson BRx7 GNSS, sUAS field operations
+
+<a href="images/sea-island/field_selfie.jpg"><img src="images/sea-island/field_selfie.jpg"/></a>
+*In the field at Sea Island, Georgia*
