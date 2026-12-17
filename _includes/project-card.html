@@ -1,0 +1,25 @@
+{%- assign p = include.project -%}
+{%- comment -%} Space-separated tag slugs for the filter. (A whitespace-only Liquid block outputs nothing, so build it with append.) {%- endcomment -%}
+{%- assign tag_slugs = '' -%}
+{%- for t in p.tags -%}
+  {%- assign s = t | slugify -%}
+  {%- assign tag_slugs = tag_slugs | append: s | append: ' ' -%}
+{%- endfor -%}
+<article class="card" data-tags="{{ tag_slugs | strip }}">
+  <div class="card-media">
+    {%- if p.thumbnail %}
+    <img src="{{ p.thumbnail | relative_url }}" alt="" width="800" height="500" loading="lazy" decoding="async">
+    {%- else %}
+    <div class="card-placeholder ph-{{ p.tags.first | slugify }}" aria-hidden="true"><span class="mono">{{ p.tags.first }}</span></div>
+    {%- endif %}
+  </div>
+  <div class="card-body">
+    <h3 class="card-title"><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3>
+    <p class="card-summary">{{ p.summary | escape }}</p>
+    <ul class="tag-list" aria-label="Tags">
+      {%- for t in p.tags %}
+      <li class="tag">{{ t }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</article>

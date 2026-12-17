@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-contact">
+      <p class="footer-cta"><a href="{{ site.linkedin_url }}" rel="me">Connect with me on LinkedIn</a></p>
+      <ul class="social-links">
+        <li><a href="{{ site.linkedin_url }}" rel="me">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a></li>
+        <li><a href="{{ site.github_url }}" rel="me">{% include icon.html name="github" %}<span>GitHub</span></a></li>
+      </ul>
+    </div>
+    <p class="footer-meta mono">&copy; {{ site.time | date: '%Y' }} {{ site.title }} <span aria-hidden="true">·</span> {{ site.coordinates }}</p>
+  </div>
+</footer>

@@ -1,0 +1,84 @@
+# Experience timeline, newest first.
+# role: leave blank ("") to hide it. description: markdown, replace TODO with your own text.
+# projects: slugs of files in _projects/ to link under the role.
+
+roles:
+  - org: GeoOwl
+    role: Geospatial Analyst
+    location: ""
+    start: Jun 2026
+    end: Present
+    description: TODO
+    projects: [tds-production-tooling]
+
+  - org: Ambitus
+    role: "" # add title
+    location: ""
+    start: Apr 2026
+    end: Sep 2026
+    description: TODO
+    projects: [qgis-training-qc]
+
+  - org: Wiser Imagery Services
+    role: R&D Technician I
+    location: ""
+    start: Nov 2024
+    end: Nov 2025
+    description: TODO
+    projects: [wildfire-deep-learning, arcgis-pro-tooling]
+
+  - org: Lockheed Martin
+    role: "" # add title
+    location: ""
+    start: Nov 2023
+    end: Jun 2024
+    description: TODO
+
+  - org: Surdex Corporation
+    role: "" # add title
+    location: Chesterfield, MO
+    start: Aug 2023
+    end: Oct 2023
+    description: TODO
+
+  - org: Maxar Technologies via Actalent
+    role: "" # add title
+    location: ""
+    start: Oct 2021
+    end: Jun 2023
+    description: TODO
+
+  - org: The Climate Corporation
+    role: "" # add title
+    location: ""
+    start: Apr 2019
+    end: Mar 2020
+    description: TODO
+
+  - org: FTN Associates
+    role: Field Geologist 1
+    location: ""
+    start: Apr 2018
+    end: Aug 2018
+    description: TODO
+
+  - org: Arkansas Geological Survey
+    role: GIS Technician
+    location: ""
+    start: Feb 2018
+    end: Apr 2018
+    description: TODO
+
+education:
+  - degree: M.S. Geospatial Technologies
+    school: University of Oklahoma
+    date: Dec 2025
+  - degree: B.S. Geology
+    school: ""
+    date: ""
+
+credentials:
+  - name: FAA Part 107 Remote Pilot Certificate
+    status: ""
+  - name: GISP
+    status: Exam scheduled for January 2027

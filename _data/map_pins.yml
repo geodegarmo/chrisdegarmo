@@ -1,0 +1,22 @@
+# Pins for the Home page map. lat/lon in decimal degrees (WGS84).
+# project: slug of a file in _projects/.
+
+- name: Langtang, Nepal
+  lat: 28.26   # approximate: Langtang Lirung area, upstream of the Bhote Koshi corridor
+  lon: 85.45
+  project: landslide-insar-nepal-tibet
+
+- name: Pisgah National Forest, NC
+  lat: 36.11   # center of the project box on Map 1 (Mitchell Co., NC/TN line)
+  lon: -82.30
+  project: pisgah-helene-fuels
+
+- name: Eastern Cape, South Africa
+  lat: -32.3   # approximate province center
+  lon: 26.4
+  project: ey-water-quality
+
+- name: Western NC
+  lat: 35.45   # Wash Creek landslide, from the project text
+  lon: -82.68
+  project: helene-sar-coherence

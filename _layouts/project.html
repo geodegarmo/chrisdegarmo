@@ -1,0 +1,53 @@
+---
+layout: default
+---
+{%- comment -%}
+  Project text keeps its original relative paths (images/...). Rewrite them here so they
+  resolve from /projects/<slug>/ and under any baseurl. Images load lazily except the first.
+{%- endcomment -%}
+{%- assign img_base = '/images/' | relative_url -%}
+{%- assign src_new = 'src="' | append: img_base -%}
+{%- assign href_new = 'href="' | append: img_base -%}
+{%- assign body = content
+    | replace: 'src="images/', src_new
+    | replace: 'href="images/', href_new
+    | replace: '<img ', '<img loading="lazy" decoding="async" '
+    | replace_first: '<img loading="lazy" decoding="async" ', '<img decoding="async" fetchpriority="high" ' -%}
+<article class="project">
+  <header class="page-header project-header">
+    <div class="container narrow">
+      <a class="back-link mono" href="{{ '/projects/' | relative_url }}">{% include icon.html name="arrow-left" %}All projects</a>
+      <h1>{{ page.title | escape }}</h1>
+      {%- if page.subtitle and page.subtitle != '' %}
+      <p class="project-subtitle mono">{{ page.subtitle | escape }}</p>
+      {%- endif %}
+      <ul class="tag-list" aria-label="Tags">
+        {%- for t in page.tags %}
+        <li><a class="tag" href="{{ '/projects/' | relative_url }}#{{ t | slugify }}">{{ t }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </header>
+
+  <div class="container narrow">
+    <div class="prose">
+{{ body }}
+    </div>
+  </div>
+
+  <nav class="container narrow project-pager" aria-label="More projects">
+    {%- comment -%} Lists run newest first, so "next" in reading order is the older document. {%- endcomment -%}
+    {%- if page.next %}
+    <a class="pager-link pager-prev" href="{{ page.next.url | relative_url }}">
+      <span class="mono">{% include icon.html name="arrow-left" %}Previous</span>
+      <span class="pager-title">{{ page.next.title | escape }}</span>
+    </a>
+    {%- endif %}
+    {%- if page.previous %}
+    <a class="pager-link pager-next" href="{{ page.previous.url | relative_url }}">
+      <span class="mono">Next{% include icon.html name="arrow" %}</span>
+      <span class="pager-title">{{ page.previous.title | escape }}</span>
+    </a>
+    {%- endif %}
+  </nav>
+</article>

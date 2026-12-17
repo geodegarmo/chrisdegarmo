@@ -1,0 +1,179 @@
+// Experience timeline, education and credentials
+
+.experience {
+  max-width: $narrow;
+}
+
+.timeline {
+  position: relative;
+  margin: 0 0 56px;
+  padding: 0 0 0 36px;
+  list-style: none;
+
+  // Viridis line: yellow at the present, purple at the oldest role
+  &::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    bottom: 8px;
+    left: 9px;
+    width: 2px;
+    border-radius: 2px;
+    background: linear-gradient(180deg, $yellow, $green 25%, $teal 50%, $viridis-blue 75%, $viridis-purple);
+  }
+}
+
+.timeline-item {
+  position: relative;
+  margin: 0 0 20px;
+}
+
+.timeline-marker {
+  position: absolute;
+  top: 22px;
+  left: -33px;
+  width: 14px;
+  height: 14px;
+  border: 2px solid $teal;
+  border-radius: 50%;
+  background: $bg;
+}
+
+.is-current .timeline-marker {
+  border-color: $yellow;
+  background: $yellow;
+  box-shadow: 0 0 0 4px rgba($yellow, .2);
+  animation: marker-pulse 2.4s ease-out infinite;
+}
+
+@keyframes marker-pulse {
+  0% { box-shadow: 0 0 0 0 rgba($yellow, .45); }
+  100% { box-shadow: 0 0 0 12px rgba($yellow, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-current .timeline-marker {
+    animation: none;
+  }
+}
+
+.timeline-card {
+  padding: 18px 22px;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  transition: border-color .2s ease;
+
+  &:hover {
+    border-color: $border-strong;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.timeline-dates {
+  margin-bottom: 6px !important;
+  color: $muted;
+  font-size: .78rem;
+
+  .is-current & {
+    color: $yellow;
+  }
+}
+
+.timeline-org {
+  margin: 0 0 2px;
+  font-size: 1.15rem;
+}
+
+.timeline-role {
+  color: $text;
+  font-weight: 500;
+}
+
+.timeline-location {
+  margin-top: 2px !important;
+  color: $muted;
+  font-size: .78rem;
+}
+
+.timeline-desc {
+  margin-top: 12px;
+  color: $muted;
+
+  p + p {
+    margin-top: .75em;
+  }
+
+  // Placeholder text waiting to be written
+  &.is-todo p {
+    display: inline-block;
+    padding: 2px 10px;
+    border: 1px dashed rgba($yellow, .6);
+    border-radius: 6px;
+    color: $yellow;
+    font-family: $font-mono;
+    font-size: .75rem;
+  }
+}
+
+.timeline-projects {
+  margin-top: 12px !important;
+  font-size: .9rem;
+
+  .mono {
+    margin-right: 4px;
+    color: $muted;
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+  }
+}
+
+.credentials {
+  display: grid;
+  gap: 20px;
+
+  @media (min-width: $bp-sm) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.cred-card {
+  padding: 22px 24px;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+
+  h2 {
+    font-size: 1.15rem;
+  }
+}
+
+.cred-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+    border-top: 1px solid $border;
+
+    &:first-child {
+      border-top: 0;
+    }
+  }
+}
+
+.cred-name {
+  font-weight: 600;
+}
+
+.cred-meta {
+  color: $muted;
+  font-size: .78rem;
+}

@@ -1,0 +1,79 @@
+---
+title: Experience
+permalink: /experience/
+layout: default
+---
+{%- assign xp = site.data.experience -%}
+<header class="page-header">
+  <div class="container">
+    <p class="eyebrow mono">{{ xp.roles.size }} roles <span aria-hidden="true">·</span> 2018 to present</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">Roles, education and credentials.</p>
+    <p class="page-actions">
+      <a class="btn btn-primary" href="{{ '/pdf/resume.pdf' | relative_url }}" download>{% include icon.html name="download" %}Download resume <span class="mono btn-meta">PDF</span></a>
+    </p>
+  </div>
+</header>
+
+<div class="container page-body experience">
+  <section aria-labelledby="roles-title">
+    <h2 id="roles-title" class="visually-hidden">Roles</h2>
+    <ol class="timeline">
+      {%- for r in xp.roles %}
+      <li class="timeline-item{% if r.end == 'Present' %} is-current{% endif %}">
+        <span class="timeline-marker" aria-hidden="true"></span>
+        <div class="timeline-card">
+          <p class="timeline-dates mono">{{ r.start }} to {{ r.end }}</p>
+          <h3 class="timeline-org">{{ r.org }}</h3>
+          {%- if r.role and r.role != '' %}
+          <p class="timeline-role">{{ r.role }}</p>
+          {%- endif %}
+          {%- if r.location and r.location != '' %}
+          <p class="timeline-location mono">{{ r.location }}</p>
+          {%- endif %}
+          <div class="timeline-desc{% if r.description == 'TODO' %} is-todo{% endif %}">{{ r.description | markdownify }}</div>
+          {%- if r.projects %}
+          <p class="timeline-projects"><span class="mono">Related:</span>
+            {%- for slug in r.projects %}
+            {%- assign proj = site.projects | where: 'slug', slug | first %}
+            {%- if proj %}
+            <a href="{{ proj.url | relative_url }}">{{ proj.title | escape }}</a>{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}
+            {%- endif %}
+            {%- endfor %}
+          </p>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+
+  <div class="credentials">
+    <section class="cred-card" aria-labelledby="edu-title">
+      <h2 id="edu-title">Education</h2>
+      <ul class="cred-list">
+        {%- for e in xp.education %}
+        <li>
+          <span class="cred-name">{{ e.degree }}</span>
+          {%- if e.school != '' or e.date != '' %}
+          <span class="cred-meta mono">{{ e.school }}{% if e.school != '' and e.date != '' %}, {% endif %}{{ e.date }}</span>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+    <section class="cred-card" aria-labelledby="cred-title">
+      <h2 id="cred-title">Credentials</h2>
+      <ul class="cred-list">
+        {%- for c in xp.credentials %}
+        <li>
+          <span class="cred-name">{{ c.name }}</span>
+          {%- if c.status != '' %}
+          <span class="cred-meta mono">{{ c.status }}</span>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+  </div>
+</div>

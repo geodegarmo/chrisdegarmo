@@ -1,0 +1,37 @@
+---
+title: Projects
+permalink: /projects/
+layout: default
+---
+{%- assign items = site.projects | sort: 'date' | reverse -%}
+<header class="page-header">
+  <div class="container">
+    <p class="eyebrow mono">{{ items.size }} projects <span aria-hidden="true">·</span> {{ site.data.tags.size }} tags</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">Research, analysis and software, newest first. Filter by tag to narrow the list.</p>
+  </div>
+</header>
+
+<section class="section section--tight" aria-labelledby="project-list-title">
+  <div class="container">
+    <h2 id="project-list-title" class="visually-hidden">Project list</h2>
+    <div class="filter" data-filter hidden>
+      <p class="filter-label mono" id="filter-label">Filter by tag</p>
+      <div class="filter-buttons" role="group" aria-labelledby="filter-label">
+        <button type="button" class="chip" data-filter-tag="all" aria-pressed="true">All <span class="chip-count">{{ items.size }}</span></button>
+        {%- for t in site.data.tags %}
+        {%- assign n = 0 %}
+        {%- for p in items %}{% if p.tags contains t %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+        <button type="button" class="chip" data-filter-tag="{{ t | slugify }}" data-filter-label="{{ t }}" aria-pressed="false">{{ t }} <span class="chip-count">{{ n }}</span></button>
+        {%- endfor %}
+      </div>
+      <p class="filter-status mono" role="status" data-filter-status></p>
+    </div>
+
+    <div class="card-grid" data-filter-grid>
+      {%- for p in items %}
+        {% include project-card.html project=p %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>

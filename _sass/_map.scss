@@ -1,0 +1,197 @@
+// Home page project map (MapLibre GL, loaded on demand)
+
+.map-frame {
+  position: relative;
+}
+
+.project-map {
+  position: relative;
+  height: 380px;
+  overflow: hidden;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface url("../img/topo.svg") center / cover no-repeat;
+
+  @media (min-width: $bp-md) {
+    height: 440px;
+  }
+
+  &.is-ready {
+    background: $bg-deep;
+  }
+
+  .maplibregl-canvas:focus-visible {
+    outline: 2px solid $yellow;
+    outline-offset: -2px;
+  }
+}
+
+.map-status {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid $border;
+  border-radius: 999px;
+  background: rgba($bg, .85);
+  color: $muted;
+  font-size: .75rem;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+
+  .is-ready & {
+    display: none;
+  }
+}
+
+// Pins. MapLibre positions .map-pin with its own transform, so animate the children only.
+.map-pin {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid $yellow;
+    outline-offset: 3px;
+  }
+}
+
+.map-pin-dot {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 14px;
+  height: 14px;
+  border: 2px solid $bg;
+  border-radius: 50%;
+  background: $yellow;
+  box-shadow: 0 0 0 3px rgba($teal, .7), 0 0 16px rgba($yellow, .6);
+  transition: transform .2s $ease;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    bottom: -6px;
+    left: -6px;
+    border: 1px solid rgba($yellow, .6);
+    border-radius: 50%;
+    animation: pin-pulse 2.6s ease-out infinite;
+  }
+}
+
+@keyframes pin-pulse {
+  0% { transform: scale(.6); opacity: 1; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-pin-dot::after {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+.map-pin:hover .map-pin-dot,
+.map-pin:focus-visible .map-pin-dot {
+  transform: scale(1.25);
+}
+
+.map-pin-label {
+  position: absolute;
+  left: 28px;
+  top: 50%;
+  padding: 3px 9px;
+  border: 1px solid $border-strong;
+  border-radius: 6px;
+  background: rgba($bg, .92);
+  color: $text;
+  font-family: $font-mono;
+  font-size: .72rem;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-4px, -50%);
+  transition: opacity .15s ease, transform .15s ease;
+  pointer-events: none;
+}
+
+.map-pin:hover .map-pin-label,
+.map-pin:focus-visible .map-pin-label {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+
+// MapLibre controls on a dark theme
+.project-map {
+  .maplibregl-ctrl-group {
+    border: 1px solid $border-strong;
+    background: $surface;
+    box-shadow: none;
+
+    button + button {
+      border-top-color: $border-strong;
+    }
+
+    button .maplibregl-ctrl-icon {
+      filter: invert(1) brightness(.9);
+    }
+  }
+
+  // MapLibre's CSS is injected after ours, so match its specificity plus one class
+  .maplibregl-ctrl.maplibregl-ctrl-attrib,
+  .maplibregl-ctrl-attrib.maplibregl-compact,
+  .maplibregl-ctrl-attrib.maplibregl-compact-show {
+    background-color: rgba($bg, .85);
+    color: $muted;
+
+    a {
+      color: $muted;
+    }
+  }
+
+  .maplibregl-ctrl-attrib-button {
+    filter: invert(1);
+  }
+
+  .maplibregl-cooperative-gesture-screen {
+    font-family: $font-sans;
+  }
+}
+
+// Text list under the map (also the fallback when the map cannot load)
+.map-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 14px 16px;
+    border: 1px solid $border;
+    border-radius: $radius-sm;
+    background: $surface;
+  }
+
+  a {
+    font-size: .9rem;
+    line-height: 1.4;
+  }
+}
+
+.map-list-coords {
+  color: $muted;
+  font-size: .72rem;
+}
+
+.map-list-name {
+  font-weight: 600;
+}

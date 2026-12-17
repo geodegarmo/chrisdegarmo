@@ -1,0 +1,222 @@
+.site-header {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid rgba($border, .8);
+  background: rgba($bg, .86);
+  -webkit-backdrop-filter: saturate(140%) blur(12px);
+  backdrop-filter: saturate(140%) blur(12px);
+}
+
+.header-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: $header-h;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -.01em;
+  text-decoration: none;
+
+  &:hover {
+    color: $yellow;
+  }
+}
+
+.brand-mark {
+  flex: none;
+}
+
+.coord-readout {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border: 1px solid $border;
+  border-radius: 999px;
+  color: $muted;
+  font-size: .72rem;
+  white-space: nowrap;
+
+  .icon {
+    color: $teal;
+  }
+
+  @media (min-width: $bp-sm) {
+    display: inline-flex;
+  }
+}
+
+// Navigation
+
+.site-nav {
+  margin-left: auto;
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    position: relative;
+    display: block;
+    padding: 8px 12px;
+    border-radius: $radius-sm;
+    color: $muted;
+    font-size: .93rem;
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover {
+      color: $yellow;
+    }
+
+    &[aria-current="page"] {
+      color: #fff;
+
+      &::after {
+        content: "";
+        position: absolute;
+        left: 12px;
+        right: 12px;
+        bottom: 2px;
+        height: 2px;
+        border-radius: 2px;
+        background: $teal;
+      }
+    }
+  }
+}
+
+.nav-toggle {
+  display: none;
+}
+
+// Collapsed menu: only when JavaScript is running, so the links stay reachable without it
+@media (max-width: $bp-md - 1px) {
+  .js {
+    .nav-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 1px solid $border;
+      border-radius: $radius-sm;
+      background: transparent;
+      color: $text;
+      cursor: pointer;
+
+      &:hover {
+        border-color: $teal;
+      }
+    }
+
+    .nav-toggle-bars,
+    .nav-toggle-bars::before,
+    .nav-toggle-bars::after {
+      display: block;
+      width: 18px;
+      height: 2px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: transform .2s $ease, opacity .2s ease;
+    }
+
+    .nav-toggle-bars {
+      position: relative;
+
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+      }
+
+      &::before { top: -6px; }
+      &::after { top: 6px; }
+    }
+
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bars {
+      background: transparent;
+
+      &::before { transform: translateY(6px) rotate(45deg); }
+      &::after { transform: translateY(-6px) rotate(-45deg); }
+    }
+
+    .site-nav {
+      display: none;
+      position: absolute;
+      top: $header-h;
+      left: 0;
+      right: 0;
+      margin: 0;
+      padding: 8px 20px 20px;
+      border-bottom: 1px solid $border;
+      background: $bg;
+      box-shadow: 0 24px 40px rgba(0, 0, 0, .45);
+
+      ul {
+        flex-direction: column;
+        gap: 0;
+      }
+
+      a {
+        padding: 14px 4px;
+        border-bottom: 1px solid $border;
+        border-radius: 0;
+        font-size: 1.05rem;
+
+        &[aria-current="page"]::after {
+          left: auto;
+          right: 4px;
+          top: 50%;
+          bottom: auto;
+          width: 8px;
+          height: 8px;
+          margin-top: -4px;
+          border-radius: 50%;
+          background: $yellow;
+        }
+      }
+    }
+
+    &.nav-open .site-nav {
+      display: block;
+    }
+
+    // Brand on the left, readout and menu button pushed right
+    .brand {
+      margin-right: auto;
+    }
+  }
+}
+
+// Without JS on narrow screens the links wrap under the brand
+@media (max-width: $bp-md - 1px) {
+  html:not(.js) .header-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 12px;
+    padding-bottom: 8px;
+  }
+
+  html:not(.js) .site-nav {
+    width: 100%;
+    margin-left: 0;
+  }
+}

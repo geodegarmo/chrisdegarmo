@@ -1,0 +1,150 @@
+// Page headers, sections and shared page parts
+
+.page-header {
+  position: relative;
+  overflow: hidden;
+  padding: 56px 0 40px;
+  border-bottom: 1px solid $border;
+  background:
+    radial-gradient(50% 120% at 90% 0%, rgba($viridis-blue, .22), transparent 70%),
+    $bg;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: url("../img/topo.svg") 70% 30% / cover no-repeat;
+    opacity: .1;
+    -webkit-mask-image: linear-gradient(90deg, transparent 20%, #000 80%);
+    mask-image: linear-gradient(90deg, transparent 20%, #000 80%);
+    pointer-events: none;
+  }
+
+  .container {
+    position: relative;
+  }
+
+  h1 {
+    max-width: 24ch;
+  }
+
+  @media (min-width: $bp-md) {
+    padding: 80px 0 56px;
+  }
+}
+
+.page-actions {
+  margin: 24px 0 0;
+}
+
+.page-body {
+  padding-top: 40px;
+  padding-bottom: 72px;
+
+  // Keep long-form text at a readable line length on wide pages
+  > .prose {
+    max-width: 75ch;
+  }
+}
+
+.section {
+  padding: 64px 0;
+
+  @media (min-width: $bp-md) {
+    padding: 88px 0;
+  }
+
+  & + .section {
+    border-top: 1px solid $border;
+  }
+}
+
+.section--tight {
+  padding-top: 32px;
+}
+
+.section--alt {
+  background: linear-gradient(180deg, $bg-deep, $bg);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-bottom: 28px;
+
+  h2 {
+    margin: 0;
+  }
+}
+
+.section-intro {
+  max-width: 62ch;
+  margin-top: -12px;
+  margin-bottom: 24px;
+  color: $muted;
+}
+
+// Footer
+
+.site-footer {
+  flex: none;
+  padding: 40px 0;
+  border-top: 1px solid $border;
+  background: $bg-deep;
+  color: $muted;
+  font-size: .92rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+}
+
+.footer-cta {
+  margin: 0;
+  font-weight: 600;
+}
+
+.social-links {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: $radius-sm;
+    color: $muted;
+    text-decoration: none;
+
+    &:hover {
+      color: $yellow;
+    }
+  }
+}
+
+.footer-meta {
+  margin: 0;
+  font-size: .75rem;
+}

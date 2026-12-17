@@ -1,0 +1,41 @@
+// Design tokens
+//
+// Contrast (WCAG 2.1, computed), AA needs 4.5:1 for normal text:
+//   text   #e6edf3  on bg 15.85, on surface 14.71, on surface-2 13.38
+//   muted  #9aa7b8  on bg  7.66, on surface  7.11, on surface-2  6.47
+//   teal   #21918c  on bg  4.90, on surface  4.55  (passes AA)
+//                   on surface-2 4.13: FAILS, so never put teal text on $surface-2
+//   yellow #fde725  on bg 14.83; bg-colored text on yellow 14.83
+//   bg-colored text on teal 4.90; white on teal only 3.82, so buttons use dark text
+// Purple and blue are decorative only (gradients, timeline, placeholders).
+
+$bg: #0b1220;
+$bg-deep: #070c17;
+$surface: #121a2b;
+$surface-2: #18223a;
+$border: #233049;
+$border-strong: #34425f;
+
+$text: #e6edf3;
+$muted: #9aa7b8;
+
+$viridis-purple: #440154;
+$viridis-blue: #3b528b;
+$teal: #21918c;
+$green: #5ec962;
+$yellow: #fde725;
+
+$font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+$radius: 14px;
+$radius-sm: 8px;
+$header-h: 64px;
+$container: 1160px;
+$narrow: 860px;
+
+$bp-sm: 560px;
+$bp-md: 860px;
+$bp-lg: 1100px;
+
+$ease: cubic-bezier(.2, .7, .2, 1);

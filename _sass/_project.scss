@@ -1,0 +1,253 @@
+// Single project pages and long-form text
+
+@mixin caption {
+  display: block;
+  margin-bottom: 1.75rem;
+  color: $muted;
+  font-size: .88rem;
+  font-style: italic;
+  line-height: 1.55;
+}
+
+.project-header {
+  h1 {
+    max-width: none;
+    font-size: clamp(1.75rem, 4.2vw, 2.6rem);
+  }
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+  color: $muted;
+  font-size: .8rem;
+  text-decoration: none;
+
+  &:hover {
+    color: $yellow;
+  }
+}
+
+.project-subtitle {
+  margin: 0 0 18px;
+  color: $muted;
+  font-size: .85rem;
+}
+
+.project .prose {
+  padding: 40px 0 24px;
+}
+
+.prose {
+  font-size: 1.04rem;
+  line-height: 1.72;
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  h2 {
+    margin-top: 1.6em;
+  }
+
+  h3 {
+    margin-top: 1.6em;
+  }
+
+  p,
+  ul,
+  ol {
+    margin: 0 0 1.1em;
+  }
+
+  strong {
+    color: #fff;
+    font-weight: 600;
+  }
+
+  ul,
+  ol {
+    padding-left: 1.25em;
+  }
+
+  li {
+    margin: .35em 0;
+    padding-left: .25em;
+  }
+
+  li::marker {
+    color: $teal;
+  }
+
+  // Figures: images keep their original markup, styled here
+  img {
+    display: block;
+    margin: 1.75rem 0 .6rem;
+    border: 1px solid $border;
+    border-radius: 10px;
+    background: $surface;
+  }
+
+  img + img {
+    margin-top: 12px;
+  }
+
+  // Caption: italic text right after an image, or after a link wrapping one.
+  // Two rules so browsers without :has() still style the first case.
+  img + em {
+    @include caption;
+  }
+
+  a:has(img) + em {
+    @include caption;
+  }
+
+  details {
+    margin: 1.5rem 0 2rem;
+    padding: 4px 20px;
+    border: 1px solid $border;
+    border-radius: $radius;
+    background: $surface;
+
+    > br:first-of-type {
+      display: none;
+    }
+
+    p > i {
+      display: block;
+      color: $muted;
+      font-size: .88rem;
+      line-height: 1.55;
+    }
+
+    img {
+      margin-top: 1.25rem;
+    }
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+    color: $text;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      content: "";
+      flex: none;
+      width: 8px;
+      height: 8px;
+      border-right: 2px solid $teal;
+      border-bottom: 2px solid $teal;
+      transform: rotate(-45deg);
+      transition: transform .2s $ease;
+    }
+
+    &:hover {
+      color: $yellow;
+    }
+  }
+
+  details[open] > summary::before {
+    transform: rotate(45deg);
+  }
+
+  .zoomable {
+    cursor: zoom-in;
+  }
+}
+
+.highlights {
+  ul {
+    padding-left: 0;
+    list-style: none;
+  }
+
+  li {
+    position: relative;
+    margin: 0;
+    padding: 14px 0 14px 28px;
+    border-bottom: 1px solid $border;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 1.35em;
+      width: 9px;
+      height: 9px;
+      border: 2px solid $teal;
+      border-radius: 50%;
+    }
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+}
+
+// Previous / next
+
+.project-pager {
+  display: grid;
+  gap: 16px;
+  padding-top: 24px;
+  padding-bottom: 80px;
+
+  @media (min-width: $bp-sm) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pager-link {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 20px;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  color: $text;
+  text-decoration: none;
+  transition: border-color .2s ease;
+
+  .mono {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: $muted;
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+  }
+
+  &:hover {
+    border-color: $teal;
+    color: $yellow;
+  }
+}
+
+.pager-next {
+  text-align: right;
+
+  @media (min-width: $bp-sm) {
+    grid-column: 2;
+  }
+
+  .mono {
+    justify-content: flex-end;
+  }
+}
+
+.pager-title {
+  font-weight: 600;
+  line-height: 1.35;
+}

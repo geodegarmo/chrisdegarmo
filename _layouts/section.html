@@ -1,0 +1,58 @@
+---
+layout: default
+---
+{%- comment -%}
+  Lists projects from the collection.
+  list_tags:      show projects that have any of these tags
+  exclude_tags:   then drop projects that have any of these tags
+  list_community: also show projects with `community: true`
+{%- endcomment -%}
+{%- assign items = site.projects | sort: 'date' | reverse -%}
+{%- assign selected = '' -%}
+{%- for p in items -%}
+  {%- assign keep = false -%}
+  {%- if page.list_community and p.community -%}{%- assign keep = true -%}{%- endif -%}
+  {%- for t in p.tags -%}
+    {%- if page.list_tags contains t -%}{%- assign keep = true -%}{%- endif -%}
+  {%- endfor -%}
+  {%- for t in p.tags -%}
+    {%- if page.exclude_tags contains t -%}{%- assign keep = false -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if keep -%}{%- assign selected = selected | append: p.slug | append: ',' -%}{%- endif -%}
+{%- endfor -%}
+{%- assign selected = selected | split: ',' -%}
+
+<header class="page-header">
+  <div class="container">
+    <p class="eyebrow mono">{{ selected.size }} project{% if selected.size != 1 %}s{% endif %}{% if page.list_tags %} <span aria-hidden="true">·</span> {{ page.list_tags | join: ', ' }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {%- if page.intro %}
+    <p class="lede">{{ page.intro }}</p>
+    {%- endif %}
+  </div>
+</header>
+
+{%- assign body = content | strip -%}
+{%- if body != '' %}
+<div class="container page-body">
+  <div class="prose">
+{{ content }}
+  </div>
+</div>
+{%- endif %}
+
+<section class="section" aria-labelledby="section-list-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="section-list-title">{{ page.list_title | default: 'Projects' }}</h2>
+      <a class="text-link" href="{{ '/projects/' | relative_url }}">All projects {% include icon.html name="arrow" %}</a>
+    </div>
+    <div class="card-grid">
+      {%- for p in items %}
+        {%- if selected contains p.slug %}
+          {% include project-card.html project=p %}
+        {%- endif %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
