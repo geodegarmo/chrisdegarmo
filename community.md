@@ -12,7 +12,7 @@ list_community: true
 **Education and Credentials**
 
 - M.S. Geospatial Technologies, University of Oklahoma (December 2025)
-- B.S. Geology
+- B.S. Geology, University of Arkansas at Little Rock
 - FAA Part 107 Remote Pilot Certificate
 - GISP exam scheduled for January 2027
 - FME (Safe Software) training and certification in progress
@@ -22,7 +22,6 @@ list_community: true
 - Chapter Treasurer
 - Helping plan the chapter's February conference and leading outreach to speakers and partner organizations
 - Leading the rebrand from Carolina URISA to GPN Carolina, including a new logo and website
-- Preparing a hands-on workshop on geospatial foundation models (Prithvi, Clay) covering fine-tuning and embeddings with TorchGeo and TerraTorch
 
 **AI Readiness in Government GIS Workshop**
 

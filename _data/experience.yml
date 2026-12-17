@@ -1,80 +1,101 @@
 # Experience timeline, newest first.
-# role: leave blank ("") to hide it. description: markdown, replace TODO with your own text.
+# role / location: leave blank ("") to hide. description: markdown (bullets with "- "), blank to hide.
 # projects: slugs of files in _projects/ to link under the role.
 
 roles:
   - org: GeoOwl
-    role: Geospatial Analyst
-    location: ""
+    role: Geospatial Analyst, TDS Production and QC
+    location: Remote
     start: Jun 2026
     end: Present
-    description: TODO
+    description: |
+      - Produce and validate Topographic Data Store (TDS) features in ArcGIS Pro against NGA schema and extraction specifications, resolving coverage, duplicate-vertex and invalid-geometry errors flagged by automated QAC validation.
+      - Built a C# ArcGIS Pro SDK add-in that batch-corrects QAC-flagged coverage and duplicate-vertex errors in a single EditOperation, matching targets by feature ID and feature code and reporting records it cannot repair for manual review.
+      - Wrote Arcade attribute rules that classify features by geodesic area thresholds, enforcing correct attribution at edit time instead of in post-QC.
+      - Ran topology gap-filling and batch geoprocessing workflows, and built a ribbon tool that automates bridge feature construction.
+      - Built a TDS and GCES schema crosswalk workbook that maps feature codes and attribute rules between the two specifications.
     projects: [tds-production-tooling]
 
-  - org: Ambitus
-    role: "" # add title
-    location: ""
+  - org: Ambitus (Project Ares)
+    role: GIS / Data Quality Engineer (Contract)
+    location: Remote
     start: Apr 2026
     end: Sep 2026
-    description: TODO
+    description: |
+      - Built qgis-task-qc, a Python validation package with 60+ automated tests that checks structure, naming conventions and rubric alignment across a large library of GIS task content.
+      - Authored hands-on GIS workflow tasks and rubrics covering NHD stream networks, rule-based symbology, stream extraction, contour derivation and terrain analysis.
     projects: [qgis-training-qc]
 
   - org: Wiser Imagery Services
-    role: R&D Technician I
-    location: ""
+    role: Research and Development Technician I
+    location: Remote
     start: Nov 2024
     end: Nov 2025
-    description: TODO
+    description: |
+      - Reduced GEOINT production rework by tightening TDS attribute classification criteria across 1:50k to 1:500k scales per NGA requirements (Hexagon 298).
+      - Developed an ArcGIS QA/QC toolset for MGCP production that automates divided highway and bridge split/merge operations, preserving road network connectivity and cutting manual editing time on large AOIs.
+      - Built ArcGIS Pro add-ins in Python and C# and PowerShell scripts for Git-based team collaboration on shared tooling.
     projects: [wildfire-deep-learning, arcgis-pro-tooling]
 
   - org: Lockheed Martin
-    role: "" # add title
-    location: ""
+    role: Geospatial Software Testing Engineer (Contract)
+    location: Greensboro, NC
     start: Nov 2023
     end: Jun 2024
-    description: TODO
+    description: |
+      - Tested REST API functionality in geospatial data automation pipelines, validating data integrity across each pipeline stage.
+      - Authored technical documentation for the Defence Gridded Elevation Data (DGED) and Digital Terrain Elevation Data (DTED) standards.
+      - Coordinated with project managers and developers across every phase of the software testing lifecycle.
 
   - org: Surdex Corporation
-    role: "" # add title
+    role: 3D GIS Compilation Analyst
     location: Chesterfield, MO
     start: Aug 2023
     end: Oct 2023
-    description: TODO
+    description: |
+      - Compiled digital surface models from stereo aerial imagery in ArcMap and ran QA/QC against client accuracy and attribution requirements.
 
-  - org: Maxar Technologies via Actalent
-    role: "" # add title
-    location: ""
+  - org: Maxar Technologies (via Actalent)
+    role: Geospatial Analyst (Contract)
+    location: Saint Louis, MO (Remote)
     start: Oct 2021
     end: Jun 2023
-    description: TODO
+    description: |
+      - Extracted and attributed vector features from satellite and aerial imagery for the Janus Geography program, then performed QA/QC on vector and raster deliverables in ArcGIS and ERDAS Imagine.
+      - Applied USCS/USDA soil and land cover classification to Sentinel-2 A/B/C 10 m imagery for soils, terrain and land cover analysis.
+      - Wrote rework guidance and mentored analysts to meet higher accuracy standards on delivered products.
 
   - org: The Climate Corporation
-    role: "" # add title
-    location: ""
+    role: Field Equipment Engineer
+    location: Saint Louis, MO
     start: Apr 2019
     end: Mar 2020
-    description: TODO
+    description: |
+      - Planned and flew sUAS data collection over agricultural fields under FAA Part 107 with a DJI Matrice 600 and custom sensor payload.
+      - Wrote standard operating procedures for sensor operation and field deployment, and Python ingestion scripts feeding an AWS backend.
 
-  - org: FTN Associates
+  - org: FTN Associates, Ltd.
     role: Field Geologist 1
-    location: ""
+    location: Little Rock, AR
     start: Apr 2018
     end: Aug 2018
-    description: TODO
+    description: ""
 
   - org: Arkansas Geological Survey
     role: GIS Technician
-    location: ""
+    location: Little Rock, AR
     start: Feb 2018
     end: Apr 2018
-    description: TODO
+    description: ""
 
 education:
   - degree: M.S. Geospatial Technologies
     school: University of Oklahoma
     date: Dec 2025
+    note: Gamma Sigma Theta honor society, March 2025
+    project: helene-sar-coherence   # linked as the capstone
   - degree: B.S. Geology
-    school: ""
+    school: University of Arkansas at Little Rock
     date: ""
 
 credentials:
@@ -82,3 +103,5 @@ credentials:
     status: ""
   - name: GISP
     status: Exam scheduled for January 2027
+  - name: Safe Software FME Certified Professional
+    status: In progress

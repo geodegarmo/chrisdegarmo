@@ -9,9 +9,6 @@ layout: default
     <p class="eyebrow mono">{{ xp.roles.size }} roles <span aria-hidden="true">·</span> 2018 to present</p>
     <h1>{{ page.title }}</h1>
     <p class="lede">Roles, education and credentials.</p>
-    <p class="page-actions">
-      <a class="btn btn-primary" href="{{ '/pdf/resume.pdf' | relative_url }}" download>{% include icon.html name="download" %}Download resume <span class="mono btn-meta">PDF</span></a>
-    </p>
   </div>
 </header>
 
@@ -31,7 +28,10 @@ layout: default
           {%- if r.location and r.location != '' %}
           <p class="timeline-location mono">{{ r.location }}</p>
           {%- endif %}
-          <div class="timeline-desc{% if r.description == 'TODO' %} is-todo{% endif %}">{{ r.description | markdownify }}</div>
+          {%- assign desc = r.description | strip %}
+          {%- if desc != '' %}
+          <div class="timeline-desc{% if desc == 'TODO' %} is-todo{% endif %}">{{ desc | markdownify }}</div>
+          {%- endif %}
           {%- if r.projects %}
           <p class="timeline-projects"><span class="mono">Related:</span>
             {%- for slug in r.projects %}
@@ -57,6 +57,15 @@ layout: default
           <span class="cred-name">{{ e.degree }}</span>
           {%- if e.school != '' or e.date != '' %}
           <span class="cred-meta mono">{{ e.school }}{% if e.school != '' and e.date != '' %}, {% endif %}{{ e.date }}</span>
+          {%- endif %}
+          {%- if e.project %}
+          {%- assign cap = site.projects | where: 'slug', e.project | first %}
+          {%- if cap %}
+          <span class="cred-note">Capstone: <a href="{{ cap.url | relative_url }}">{{ cap.title | escape }}</a></span>
+          {%- endif %}
+          {%- endif %}
+          {%- if e.note and e.note != '' %}
+          <span class="cred-note">{{ e.note }}</span>
           {%- endif %}
         </li>
         {%- endfor %}
