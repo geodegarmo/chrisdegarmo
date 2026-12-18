@@ -16,11 +16,11 @@ featured: false
 Drone lidar survey of the shoreline at Sea Island, Georgia, for coastal erosion. This project covers data collection and processing.
 
 - Flew a DJI M300 with an L1 LiDAR sensor
-- Set ground control with a Carlson BRx7 GNSS receiver
+- Set ground control points with a Carlson BRx7 GNSS receiver
 - Processed the collected lidar data
 
-<a href="images/sea-island/brx7_ground_control.jpg"><img alt="Carlson BRx7 GNSS receiver and RT4 data collector collecting ground control on the beach" src="images/sea-island/brx7_ground_control.jpg"/></a>
-*Carlson BRx7 GNSS receiver and RT4 data collector collecting ground control on the beach*
+<a href="images/sea-island/brx7_ground_control.jpg"><img alt="Carlson BRx7 GNSS receiver and RT4 data collector collecting a ground control point on the beach" src="images/sea-island/brx7_ground_control.jpg"/></a>
+*Carlson BRx7 GNSS receiver and RT4 data collector collecting a ground control point on the beach*
 
 **Technologies:** DJI M300, L1 LiDAR, Carlson BRx7 GNSS, sUAS field operations
 
