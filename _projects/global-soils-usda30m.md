@@ -6,6 +6,7 @@ tags: ["Land Cover & Soils"]
 thumbnail: images/thumbs/global-soils-usda30m.jpg
 image: images/global-soils/coverage-map.png  # social preview image
 summary: "Global soils mapping for the USDA: USCS soil classification built from digitized geologic maps and a global land cover product into the USDA30m raster product."
+description: "Global soils mapping for the USDA: USCS soil classification built from digitized geologic maps and a global land cover product into the USDA30m raster product."
 featured: false
 ---
 

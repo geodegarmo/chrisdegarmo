@@ -6,11 +6,12 @@ tags: [Earth Engine, SAR/InSAR, Disaster Response]
 thumbnail: images/thumbs/helene-earth-engine.jpg
 image: images/Pre_Flood_VV-VH_Vegetation_Index.jpg  # social preview image
 summary: "Hurricane Helene vegetation change from a VV-VH radar vegetation index, the Wash Creek landslide and an interactive Earth Engine app."
+description: "Hurricane Helene vegetation change from a VV-VH radar vegetation index, the Wash Creek landslide and an interactive Earth Engine app."
 featured: false
 ---
 
-<img src="images/Pre_Flood_VV-VH_Vegetation_Index.jpg"/>
-<img src="images/Post_Flood_VV-VH_Vegetation_Index.jpg"/>
+<img alt="VV-VH radar vegetation index showing vegetation health changes across the study region (before)" src="images/Pre_Flood_VV-VH_Vegetation_Index.jpg"/>
+<img alt="VV-VH radar vegetation index showing vegetation health changes across the study region (after)" src="images/Post_Flood_VV-VH_Vegetation_Index.jpg"/>
 *VV-VH radar vegetation index showing vegetation health changes across the study region*
 
 

@@ -5,6 +5,7 @@ date: 2025-04-01  # approximate, used for sort order only
 tags: [Machine Learning, "Land Cover & Soils"]
 thumbnail:  # no image yet: the card shows a generated placeholder
 summary: "A high-resolution land cover pipeline for continental-scale processing using Sentinel-2 super-resolution, DASK and AWS."
+description: "A high-resolution land cover pipeline for continental-scale processing using Sentinel-2 super-resolution, DASK and AWS."
 featured: false
 ---
 

@@ -5,6 +5,7 @@ date: 2025-03-01  # approximate (Wiser Imagery Services)
 tags: [Software]
 thumbnail:  # no image yet: the card shows a generated placeholder
 summary: "ArcGIS Pro add-in tools that automate contour annotation and elevation labeling."
+description: "ArcGIS Pro add-in tools that automate contour annotation and elevation labeling."
 featured: false
 ---
 

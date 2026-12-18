@@ -6,10 +6,11 @@ tags: [Lidar, SAR/InSAR, Machine Learning, Disaster Response, "Land Cover & Soil
 thumbnail: images/thumbs/pisgah-helene-fuels.jpg
 image: images/pisgah/map02_helene.jpg  # social preview image
 summary: "An 11-map Hurricane Helene blowdown and hazardous fuels analysis combining lidar, Sentinel-2, Landsat thermal, NISAR and LANDFIRE data."
+description: "An 11-map Hurricane Helene blowdown and hazardous fuels analysis combining lidar, Sentinel-2, Landsat thermal, NISAR and LANDFIRE data."
 featured: true
 ---
 
-<a href="images/pisgah/map02_helene.jpg"><img src="images/pisgah/map02_helene.jpg"/></a>
+<a href="images/pisgah/map02_helene.jpg"><img alt="Hurricane Helene canopy damage from Sentinel-2 NBR change (dNBR)" src="images/pisgah/map02_helene.jpg"/></a>
 *Hurricane Helene canopy damage from Sentinel-2 NBR change (dNBR)*
 
 Hurricane Helene left large areas of blowdown across the Pisgah National Forest, sharply raising fuel loads and wildfire risk. I produced an 11-map analysis series on blowdown, terrain and fuels in the forest, combining multi-date lidar, optical, thermal and L-band radar data with LANDFIRE fuels.
@@ -22,36 +23,36 @@ Hurricane Helene left large areas of blowdown across the Pisgah National Forest,
 - Post-Helene fire behavior fuel models (LANDFIRE 2025, Scott and Burgan FBFM40)
 - Surface heating over blowdown from Landsat thermal data, and Appalachian Trail viewshed analysis
 
-<a href="images/pisgah/map11_canopychange.jpg"><img src="images/pisgah/map11_canopychange.jpg"/></a>
+<a href="images/pisgah/map11_canopychange.jpg"><img alt="Canopy height loss after Hurricane Helene: 2025 lidar minus 2017 lidar, 3 ft cells, with a 1:8,000 detail inset" src="images/pisgah/map11_canopychange.jpg"/></a>
 *Canopy height loss after Hurricane Helene: 2025 lidar minus 2017 lidar, 3 ft cells, with a 1:8,000 detail inset*
 
-<a href="images/pisgah/chm_before_after_15ft.jpg"><img src="images/pisgah/chm_before_after_15ft.jpg"/></a>
+<a href="images/pisgah/chm_before_after_15ft.jpg"><img alt="Lidar canopy height before (2017) and after (2025) Helene, and the change between them (before)" src="images/pisgah/chm_before_after_15ft.jpg"/></a>
 *Lidar canopy height before (2017) and after (2025) Helene, and the change between them*
 
-<a href="images/pisgah/map09_fuels.jpg"><img src="images/pisgah/map09_fuels.jpg"/></a>
+<a href="images/pisgah/map09_fuels.jpg"><img alt="Fuels after Helene: LANDFIRE 2025 fire behavior fuel models, grouped, with blowdown fuel models in red" src="images/pisgah/map09_fuels.jpg"/></a>
 *Fuels after Helene: LANDFIRE 2025 fire behavior fuel models, grouped, with blowdown fuel models in red*
 
-<img src="images/pisgah/pisgah_s2_timelapse.gif"/>
+<video src="images/pisgah/pisgah_s2_timelapse.mp4" autoplay muted loop playsinline preload="metadata" controls aria-label="Sentinel-2 timelapse of Pisgah National Forest, 2023 to 2026"></video>
 *Sentinel-2 timelapse, 2023 to 2026: true color, NBR relative to intact forest, and change from the pre-Helene median*
 
 <details>
 <summary><b>More maps from this series</b></summary>
 <br>
-<a href="images/pisgah/map01_overview.jpg"><img src="images/pisgah/map01_overview.jpg"/></a>
+<a href="images/pisgah/map01_overview.jpg"><img alt="Project area, terrain and road access" src="images/pisgah/map01_overview.jpg"/></a>
 <p><i>Project area, terrain and road access</i></p>
-<a href="images/pisgah/map03_operability.jpg"><img src="images/pisgah/map03_operability.jpg"/></a>
+<a href="images/pisgah/map03_operability.jpg"><img alt="Terrain and operability: slope classes from the 2018 lidar DEM" src="images/pisgah/map03_operability.jpg"/></a>
 <p><i>Terrain and operability: slope classes from the 2018 lidar DEM</i></p>
-<a href="images/pisgah/map04_demchange.jpg"><img src="images/pisgah/map04_demchange.jpg"/></a>
+<a href="images/pisgah/map04_demchange.jpg"><img alt="Terrain change since 2018: 2025 post-Helene lidar DEM minus 2018" src="images/pisgah/map04_demchange.jpg"/></a>
 <p><i>Terrain change since 2018: 2025 post-Helene lidar DEM minus 2018</i></p>
-<a href="images/pisgah/map05_summer2026.jpg"><img src="images/pisgah/map05_summer2026.jpg"/></a>
+<a href="images/pisgah/map05_summer2026.jpg"><img alt="Change during summer 2026: Sentinel-2 dNBR and NISAR L-band HV change, with areas where both sensors agree" src="images/pisgah/map05_summer2026.jpg"/></a>
 <p><i>Change during summer 2026: Sentinel-2 dNBR and NISAR L-band HV change, with areas where both sensors agree</i></p>
-<a href="images/pisgah/map06_hazards.jpg"><img src="images/pisgah/map06_hazards.jpg"/></a>
+<a href="images/pisgah/map06_hazards.jpg"><img alt="Slides, scour and terrain change from USGS and NCGS landslide inventories and lidar" src="images/pisgah/map06_hazards.jpg"/></a>
 <p><i>Slides, scour and terrain change from USGS and NCGS landslide inventories and lidar</i></p>
-<a href="images/pisgah/map07_atview.jpg"><img src="images/pisgah/map07_atview.jpg"/></a>
+<a href="images/pisgah/map07_atview.jpg"><img alt="Appalachian Trail visibility: cumulative viewshed from observer points along the trail" src="images/pisgah/map07_atview.jpg"/></a>
 <p><i>Appalachian Trail visibility: cumulative viewshed from observer points along the trail</i></p>
-<a href="images/pisgah/map08_chm.jpg"><img src="images/pisgah/map08_chm.jpg"/></a>
+<a href="images/pisgah/map08_chm.jpg"><img alt="Pre-Helene canopy height from 2017 lidar, the baseline for measuring canopy loss" src="images/pisgah/map08_chm.jpg"/></a>
 <p><i>Pre-Helene canopy height from 2017 lidar, the baseline for measuring canopy loss</i></p>
-<a href="images/pisgah/map10_thermal.jpg"><img src="images/pisgah/map10_thermal.jpg"/></a>
+<a href="images/pisgah/map10_thermal.jpg"><img alt="Surface heating over blowdown: Landsat midday surface temperature relative to intact forest" src="images/pisgah/map10_thermal.jpg"/></a>
 <p><i>Surface heating over blowdown: Landsat midday surface temperature relative to intact forest</i></p>
 </details>
 

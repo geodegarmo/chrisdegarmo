@@ -90,11 +90,17 @@ summary: >-
       <script type="application/json" id="map-areas">{{ areas_json }}</script>
     </div>
     <ul class="map-list">
-      {%- for pin in site.data.map_pins %}
-      {%- assign proj = site.projects | where: 'slug', pin.project | first %}
+      {%- assign pin_groups = site.data.map_pins | group_by: 'project' %}
+      {%- for g in pin_groups %}
+      {%- assign proj = site.projects | where: 'slug', g.name | first %}
+      {%- assign first_pin = g.items | first %}
       <li>
-        <span class="map-list-coords mono">{{ pin.lat | abs }}° {% if pin.lat < 0 %}S{% else %}N{% endif %}, {{ pin.lon | abs }}° {% if pin.lon < 0 %}W{% else %}E{% endif %}</span>
-        <span class="map-list-name">{{ pin.name }}</span>
+        {%- if g.items.size == 1 %}
+        <span class="map-list-coords mono">{{ first_pin.lat | abs }}° {% if first_pin.lat < 0 %}S{% else %}N{% endif %}, {{ first_pin.lon | abs }}° {% if first_pin.lon < 0 %}W{% else %}E{% endif %}</span>
+        {%- else %}
+        <span class="map-list-coords mono">{{ g.items.size }} locations</span>
+        {%- endif %}
+        <span class="map-list-name">{% for pin in g.items %}{{ pin.name | split: ' (' | first }}{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}{% endfor %}</span>
         <a href="{{ proj.url | relative_url }}">{{ proj.title | escape }}</a>
       </li>
       {%- endfor %}

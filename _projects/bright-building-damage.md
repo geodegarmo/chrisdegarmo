@@ -5,6 +5,7 @@ date: 2026-05-01  # approximate (CVPR 2026), used for sort order only
 tags: [Machine Learning, SAR/InSAR, Disaster Response]
 thumbnail:  # no image yet: the card shows a generated placeholder
 summary: "All-weather, instance-level building damage mapping with Mask R-CNN adapted to fuse optical RGB and SAR input."
+description: "All-weather, instance-level building damage mapping with Mask R-CNN adapted to fuse optical RGB and SAR input."
 featured: false
 community: true  # also listed on the Community page
 ---

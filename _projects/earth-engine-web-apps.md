@@ -6,10 +6,11 @@ tags: [Earth Engine, Software]
 thumbnail: images/thumbs/earth-engine-web-apps.jpg
 image: images/earth-engine_app.jpg  # social preview image
 summary: "Interactive Google Earth Engine apps for DEM clipping and export and for Hurricane Helene vegetation health."
+description: "Interactive Google Earth Engine apps for DEM clipping and export and for Hurricane Helene vegetation health."
 featured: false
 ---
 
-<img src="images/earth-engine_app.jpg"/>
+<img alt="Screenshot of an interactive Google Earth Engine application" src="images/earth-engine_app.jpg"/>
 
 Created interactive Earth Engine applications for geospatial analysis and data export workflows.
 

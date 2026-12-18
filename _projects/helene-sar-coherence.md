@@ -4,21 +4,22 @@ subtitle: "Master's Capstone Project | University of Oklahoma"
 date: 2025-12-01  # M.S. completed December 2025
 tags: [SAR/InSAR, Disaster Response, Earth Engine]
 thumbnail: images/thumbs/helene-sar-coherence.jpg
-image: images/hurricane_helene_spatial_analysis.png  # social preview image
+image: images/hurricane_helene_spatial_analysis.jpg  # social preview image
 summary: "Master's capstone: Sentinel-1 coherence change detection of Hurricane Helene flooding, landslides and surface change across Western North Carolina."
+description: "Master's capstone: Sentinel-1 coherence change detection of Hurricane Helene flooding, landslides and surface change across Western North Carolina."
 featured: false
 ---
 
-<img src="images/hurricane_helene_spatial_analysis.png"/>
-*Comprehensive 6-panel spatial coherence analysis showing pre/post event coherence, change detection, and statistical validation (Gi*, Moran's I)*
+<img alt="Comprehensive 6-panel spatial coherence analysis showing pre/post event coherence, change detection, and statistical validation (Gi*, Moran&#x27;s I)" src="images/hurricane_helene_spatial_analysis.jpg"/>
+*Comprehensive 6-panel spatial coherence analysis showing pre/post event coherence, change detection, and statistical validation (Gi\*, Moran's I)*
 
-<img src="images/detailed_temporal_coherence_trend.png"/>
+<img alt="Temporal coherence trends revealing 3-phase recovery pattern and optimal 12-day baseline performance across 132-day monitoring period" src="images/detailed_temporal_coherence_trend.png"/>
 *Temporal coherence trends revealing 3-phase recovery pattern and optimal 12-day baseline performance across 132-day monitoring period*
 
 
 
-<img src="images/before.jpg"/> 
-<img src="images/layout_polygons30dayMapChallenge.jpg"/> 
+<img alt="Ground truth validation with imagery: Swannanoa River area before and after Hurricane Helene, showing catastrophic surface disruption detected via coherence loss in S1 and verified with high-res imagery (before)" src="images/before.jpg"/> 
+<img alt="Ground truth validation with imagery: Swannanoa River area before and after Hurricane Helene, showing catastrophic surface disruption detected via coherence loss in S1 and verified with high-res imagery (after)" src="images/layout_polygons30dayMapChallenge.jpg"/> 
 *Ground truth validation with imagery: Swannanoa River area before and after Hurricane Helene, showing catastrophic surface disruption detected via coherence loss in S1 and verified with high-res imagery*
 
 First comprehensive application of SAR coherence change detection to a major inland hurricane event in mountainous terrain. Developed automated Python workflows for operational disaster response, processing 21 Sentinel-1A interferograms across 132 days to map flood inundation, landslides, and surface modifications across Western North Carolina's complex Appalachian topography.
@@ -29,7 +30,7 @@ First comprehensive application of SAR coherence change detection to a major inl
 - Detected surface changes across 19.3% of study area (1.7M pixels) with significant coherence loss
 - Mapped individual landslide at (35.45, -82.68) with 19,226 m² affected area using UAS optical analysis
 - Quantified vegetation health changes using VV-VH radar vegetation index for ecosystem impact assessment
-- Validated 8.8% of study area as statistically significant change using Getis-Ord Gi* and Local Moran's I spatial statistics
+- Validated 8.8% of study area as statistically significant change using Getis-Ord Gi\* and Local Moran's I spatial statistics
 
 **Key Methodological Innovations:**
 
@@ -61,6 +62,6 @@ First comprehensive application of SAR coherence change detection to a major inl
 [Full Research Paper (60+ pages)](https://docs.google.com/document/d/1Auc4MV3HTTXLJxeqGQxV3w1Fe4n1zq7n/edit?usp=drive_link&ouid=118101474778123654628&rtpof=true&sd=true)
 <a href='https://ee-degarmocjd.projects.earthengine.app/view/vegetationhealths1-s2'>Interactive Vegetation Health Application</a>
 
-**Technologies:** Sentinel-1 InSAR (SLC, IW mode), SNAP/SNAPPY, Python (rasterio, GDAL, scikit-learn, NumPy), Sentinel-2, Google Earth Engine, ISCE2, Copernicus DEM, MAXAR WorldView, Getis-Ord Gi*, Local Moran's I, Maximum-Likelihood Change Detection, Enhanced Spectral Diversity Coregistration
+**Technologies:** Sentinel-1 InSAR (SLC, IW mode), SNAP/SNAPPY, Python (rasterio, GDAL, scikit-learn, NumPy), Sentinel-2, Google Earth Engine, ISCE2, Copernicus DEM, MAXAR WorldView, Getis-Ord Gi\*, Local Moran's I, Maximum-Likelihood Change Detection, Enhanced Spectral Diversity Coregistration
 
 **Research Significance:** Among the first comprehensive coherence change detection studies of inland mountainous hurricane impacts. Established new benchmarks for SAR-based disaster assessment in topographically complex environments. Contributed to enhanced understanding of hurricane impacts in regions previously considered low-risk, with direct implications for climate adaptation and disaster risk reduction strategies.

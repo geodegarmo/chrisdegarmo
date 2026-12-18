@@ -2,6 +2,7 @@
 title: Community
 permalink: /community/
 layout: section
+description: Education, credentials and the professional community I help run.
 intro: Education, credentials and the professional community I help run.
 list_title: Challenges and open source
 list_community: true

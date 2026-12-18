@@ -5,6 +5,7 @@ date: 2026-11-01  # version 1.4 released November 2026
 tags: [Software]
 thumbnail:  # no image yet: the card shows a generated placeholder
 summary: "A free, open-source desktop GIS with geoprocessing, satellite imagery AI and live open-source intelligence feeds, released for the #30DayMapChallenge."
+description: "A free, open-source desktop GIS with geoprocessing, satellite imagery AI and live open-source intelligence feeds, released for the #30DayMapChallenge."
 featured: true
 community: true  # also listed on the Community page
 ---

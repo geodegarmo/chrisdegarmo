@@ -3,6 +3,7 @@ title: Chris DeGarmo
 description: >-
   Turning satellite, radar and lidar data into maps and tools for disaster response, forest recovery and hazard monitoring.
 logo: images/headshot.jpeg
+tagline: Geospatial Analyst and Developer   # used in the Home page <title>
 lang: en-US
 url: https://geodegarmo.github.io   # used for canonical and social-share links; baseurl (/chrisdegarmo) is set by GitHub Pages
 google_analytics: G-MVCNJ94SFY
@@ -16,6 +17,9 @@ coordinates: "35.60° N, 82.55° W"
 
 author:
   name: Chris DeGarmo
+twitter:
+  card: summary_large_image
+
 social:
   name: Chris DeGarmo
   links:
@@ -25,6 +29,7 @@ social:
 # Plugins: only ones GitHub Pages supports
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 markdown: kramdown
 kramdown:
@@ -40,6 +45,10 @@ collections:
     permalink: /projects/:name/
 
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/social-card.jpg   # default share preview; a page's own image: overrides it
   - scope:
       path: ""
       type: projects

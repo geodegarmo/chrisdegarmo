@@ -5,6 +5,7 @@ date: 2026-01-01  # approximate (SAM.gov registration 2026), used for sort order
 tags: [Lidar, Software]
 thumbnail:  # no image yet: the card shows a generated placeholder
 summary: "My geospatial company in Asheville, NC: drone surveying, custom geospatial software and 3D-printed terrain models."
+description: "My geospatial company in Asheville, NC: drone surveying, custom geospatial software and 3D-printed terrain models."
 featured: false
 ---
 

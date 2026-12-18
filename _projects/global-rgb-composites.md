@@ -6,11 +6,12 @@ tags: [Software]
 thumbnail: images/thumbs/global-rgb-composites.jpg
 image: images/RGB_Image_SanFrancisco.png  # social preview image
 summary: "A cloud-based pipeline for generating global-scale RGB composites from Sentinel-2 imagery with distributed computing."
+description: "A cloud-based pipeline for generating global-scale RGB composites from Sentinel-2 imagery with distributed computing."
 featured: false
 ---
 
-<img src="images/RGB_Image_SanFrancisco.png"/>
-<img src="images/rgb_showing_urbanhotspots.png"/>
+<img alt="Sentinel-2 RGB composite of the San Francisco Bay Area" src="images/RGB_Image_SanFrancisco.png"/>
+<img alt="Sentinel-2 RGB composite highlighting urban hotspots" src="images/rgb_showing_urbanhotspots.png"/>
 
 Developed cloud-based pipeline for generating global-scale RGB composites from Sentinel-2 imagery using distributed computing frameworks.
 

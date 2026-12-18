@@ -6,10 +6,11 @@ tags: [Lidar]
 thumbnail: images/thumbs/sea-island-coastal-lidar.jpg
 image: images/sea-island/field_setup.jpg  # social preview image
 summary: "Drone lidar data collection and processing for a coastal erosion survey at Sea Island, Georgia."
+description: "Drone lidar data collection and processing for a coastal erosion survey at Sea Island, Georgia."
 featured: false
 ---
 
-<a href="images/sea-island/field_setup.jpg"><img src="images/sea-island/field_setup.jpg"/></a>
+<a href="images/sea-island/field_setup.jpg"><img alt="Ground control station for the DJI M300 set up on a tripod, with the drone and L1 staged for flight behind the dunes" src="images/sea-island/field_setup.jpg"/></a>
 *Ground control station for the DJI M300 set up on a tripod, with the drone and L1 staged for flight behind the dunes*
 
 Drone lidar survey of the shoreline at Sea Island, Georgia, for coastal erosion. This project covers data collection and processing.
@@ -18,10 +19,10 @@ Drone lidar survey of the shoreline at Sea Island, Georgia, for coastal erosion.
 - Set ground control with a Carlson BRx7 GNSS receiver
 - Processed the collected lidar data
 
-<a href="images/sea-island/brx7_ground_control.jpg"><img src="images/sea-island/brx7_ground_control.jpg"/></a>
+<a href="images/sea-island/brx7_ground_control.jpg"><img alt="Carlson BRx7 GNSS receiver and RT4 data collector collecting ground control on the beach" src="images/sea-island/brx7_ground_control.jpg"/></a>
 *Carlson BRx7 GNSS receiver and RT4 data collector collecting ground control on the beach*
 
 **Technologies:** DJI M300, L1 LiDAR, Carlson BRx7 GNSS, sUAS field operations
 
-<a href="images/sea-island/field_selfie.jpg"><img src="images/sea-island/field_selfie.jpg"/></a>
+<a href="images/sea-island/field_selfie.jpg"><img alt="In the field at Sea Island, Georgia" src="images/sea-island/field_selfie.jpg"/></a>
 *In the field at Sea Island, Georgia*

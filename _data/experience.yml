@@ -16,7 +16,7 @@ roles:
       - Built a TDS and GCES schema crosswalk workbook that maps feature codes and attribute rules between the two specifications.
     projects: [tds-production-tooling]
 
-  - org: Ambitus (Project Ares)
+  - org: Ambitus
     role: GIS / Data Quality Engineer (Contract)
     location: Remote
     start: Apr 2026

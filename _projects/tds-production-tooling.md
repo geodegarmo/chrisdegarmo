@@ -5,6 +5,7 @@ date: 2026-06-01  # start date: June 2026 to Present
 tags: [Software]
 thumbnail:  # no image yet: the card shows a generated placeholder
 summary: "C# ArcGIS Pro add-ins, Arcade attribute rules and validation tools that automate Topographic Data Store editing and QC."
+description: "C# ArcGIS Pro add-ins, Arcade attribute rules and validation tools that automate Topographic Data Store editing and QC."
 featured: false
 ---
 
