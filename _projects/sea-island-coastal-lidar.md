@@ -10,7 +10,7 @@ featured: false
 ---
 
 <a href="images/sea-island/field_setup.jpg"><img src="images/sea-island/field_setup.jpg"/></a>
-*Carlson BRx7 GNSS receiver set up on a tripod, with the DJI M300 and L1 staged for flight behind the dunes*
+*Ground control station for the DJI M300 set up on a tripod, with the drone and L1 staged for flight behind the dunes*
 
 Drone lidar survey of the shoreline at Sea Island, Georgia, for coastal erosion. This project covers data collection and processing.
 
