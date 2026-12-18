@@ -30,3 +30,44 @@
   lat: 37.77   # San Francisco Bay Area, the example RGB composite on the project page
   lon: -122.42
   project: global-rgb-composites
+
+# QGIS task library (Ambitus): one pin per mapped study area
+- name: Black Butte Crater, ID (Red Relief Image Map)
+  lat: 43.19   # approximate: Black Butte Crater lava field, Lincoln County
+  lon: -114.36
+  project: qgis-training-qc
+
+- name: Mount Mitchell and South Toe watershed, NC (viewshed, streams)
+  lat: 35.77   # approximate: Mount Mitchell summit area
+  lon: -82.26
+  project: qgis-training-qc
+
+- name: Buncombe County, NC (ELSAMAP land price)
+  lat: 35.60   # approximate: county center near Asheville
+  lon: -82.55
+  project: qgis-training-qc
+
+- name: Estes Park, CO (contours)
+  lat: 40.38
+  lon: -105.52
+  project: qgis-training-qc
+
+- name: Colorado Front Range (temperature surface)
+  lat: 39.74   # approximate: Denver area, center of the station network
+  lon: -104.99
+  project: qgis-training-qc
+
+- name: Philadelphia, PA (park access)
+  lat: 39.95
+  lon: -75.17
+  project: qgis-training-qc
+
+- name: Tennessee (job sectors, statewide)
+  lat: 36.16   # Nashville, the map's detail inset
+  lon: -86.78
+  project: qgis-training-qc
+
+- name: Raleigh, NC (multi-scale generalization)
+  lat: 35.78
+  lon: -78.64
+  project: qgis-training-qc
