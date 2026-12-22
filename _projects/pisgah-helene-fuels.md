@@ -54,12 +54,15 @@ Hurricane Helene left large areas of blowdown across the Pisgah National Forest,
 <p><i>Pre-Helene canopy height from 2017 lidar, the baseline for measuring canopy loss</i></p>
 <a href="images/pisgah/map10_thermal.jpg"><img alt="Surface heating over blowdown: Landsat midday surface temperature relative to intact forest" src="images/pisgah/map10_thermal.jpg"/></a>
 <p><i>Surface heating over blowdown: Landsat midday surface temperature relative to intact forest</i></p>
+<a href="images/pisgah/forest_type_confusion.png"><img alt="Confusion matrices for the forest type classifier: 23-feature baseline and Clay NAIP 2022 plus baseline, on a balanced sample and on all intact cells" src="images/pisgah/forest_type_confusion.png"/></a>
+<p><i>Forest type confusion matrices: the 23-feature baseline and Clay NAIP 2022 embeddings plus baseline, on a balanced 2,000-cell sample and on all intact cells (rows are the TreeMap and LANDFIRE EVT consensus label)</i></p>
 </details>
 
-**Related work, ML landcover training-data pilot (Grandfather Ranger District):**
+**Related work, forest type training data in the blowdown area:**
 
-- North Carolina orthoimagery converted from MrSID and tiled to 512 x 512 px at 0.5 m resolution
-- Bulk automated labeling followed by manual QC of 500 to 1,000 tiles, with deliberate attention to edge cases
-- Landcover classes first, then both grouped fuel types and individual Scott and Burgan (FBFM40) fuel models
+- Pre-Helene forest types mapped on a 60 ft grid over the project area in five groups: upland oak, cove and mesic hardwood, northern hardwood, white pine with hemlock and spruce-fir, and yellow pine with oak-pine
+- Training labels from cells where USFS TreeMap 2023 and LANDFIRE 2025 EVT agree (70,308 cells), checked against my own photo interpretation of a 294-point sample on leaf-off and leaf-on orthoimagery (103 points done so far)
+- Gradient boosting on terrain, 2017 lidar canopy and Sentinel-2 seasonal indices reached macro-F1 0.62; fine-tuned geospatial foundation models (Prithvi, TerraMind, Satlas, DOFA, OlmoEarth) through TerraTorch and TorchGeo reached 0.28 to 0.54 on the same block folds
+- Crossed with the lidar canopy loss: cove and mesic hardwood was stand replaced on 18.4% of its forest, against 15.8% for all forest
 
-**Technologies:** QGIS, FME, airborne lidar (USGS 3DEP, NC Phase 5, 2025 post-Helene), Sentinel-2, Landsat 8/9 thermal, NISAR, LANDFIRE 2025, Python, PyTorch
+**Technologies:** QGIS, FME, airborne lidar (USGS 3DEP, NC Phase 5, 2025 post-Helene), Sentinel-2, Landsat 8/9 thermal, NISAR, LANDFIRE 2025, Python, PyTorch, TerraTorch, TorchGeo, scikit-learn
