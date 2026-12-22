@@ -26,4 +26,4 @@ list_community: true
 
 **AI Readiness in Government GIS Workshop**
 
-- Co-leading a half-day interactive workshop with Christina Hupy (GTG) for North Carolina local and state government GIS programs; attendees complete an AI Readiness Assessment for their organization, with a Hurricane Helene damage assessment case study
+- Co-leading a half-day interactive workshop with Christina Hupy (GTG) for North Carolina local and state government GIS programs; attendees complete an AI Readiness Assessment for their organization
