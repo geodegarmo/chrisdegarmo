@@ -35,6 +35,9 @@ Hurricane Helene left large areas of blowdown across the Pisgah National Forest,
 <video src="images/pisgah/pisgah_s2_timelapse.mp4" autoplay muted loop playsinline preload="metadata" controls aria-label="Sentinel-2 timelapse of Pisgah National Forest, 2023 to 2026"></video>
 *Sentinel-2 timelapse, 2023 to 2026: true color, NBR relative to intact forest, and change from the pre-Helene median*
 
+<video src="images/pisgah/pisgah_nisar_119_timelapse.mp4" autoplay muted loop playsinline preload="metadata" controls aria-label="NISAR L-band radar timelapse of the USFS treatment units, December 2025 to December 2026"></video>
+*NISAR L-band radar timelapse, track 119, Dec 2025 to Dec 2026: HV backscatter, HV and HH change from the leaf-on reference, and 12-day coherence, with each unit's median against control forest through the start of helicopter removal on Nov 19*
+
 <details>
 <summary><b>More maps from this series</b></summary>
 <br>
