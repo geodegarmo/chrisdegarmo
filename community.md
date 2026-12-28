@@ -14,7 +14,7 @@ list_community: true
 
 - M.S. Geospatial Technologies, University of Oklahoma, December 2025
 - B.S. Geology, University of Arkansas at Little Rock, December 2016
-- FAA Part 107 Remote Pilot Certificate
+- FAA Part 107 Remote Pilot Certificate 2019 Refresher 2026-2028
 - GISP exam scheduled for June 2027
 - FME (Safe Software) training and certification in progress
 
