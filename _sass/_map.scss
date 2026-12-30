@@ -237,6 +237,13 @@
       color: $yellow;
     }
   }
+
+  // On narrow screens the attribution spans the bottom of the map; keep the
+  // legend clear of it in the empty top-left corner (zoom buttons are top-right)
+  @media (max-width: $bp-md - 1px) {
+    top: 12px;
+    bottom: auto;
+  }
 }
 
 .project-map:not(.is-ready) + .map-legend {
