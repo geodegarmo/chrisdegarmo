@@ -3,7 +3,8 @@ title: "Water Quality Prediction: EY AI & Data Challenge 2026"
 subtitle: "Competition Entry | Optimizing Clean Water Supply"
 date: 2026-03-01  # approximate (2026 challenge), used for sort order only
 tags: [Machine Learning]
-thumbnail:  # no image yet: the card shows a generated placeholder
+thumbnail: images/thumbs/ey-water-quality.jpg
+image: images/ey-water-quality/vaal-river-drainage-sample-sites.jpg  # social preview image
 summary: "Machine learning prediction of river water quality across South Africa's Eastern Cape, with a top-ten leaderboard submission."
 description: "Machine learning prediction of river water quality across South Africa's Eastern Cape, with a top-ten leaderboard submission."
 featured: true
