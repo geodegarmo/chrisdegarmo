@@ -3,7 +3,8 @@ title: "Atlas Desk: Open-Source Desktop GIS"
 subtitle: "GeoGarmeux Spatial Industries | Version 1.4 released November 2026 (#30DayMapChallenge)"
 date: 2026-11-01  # version 1.4 released November 2026
 tags: [Software]
-thumbnail:  # no image yet: the card shows a generated placeholder
+thumbnail: images/thumbs/atlas-desk.jpg
+image: images/atlas-desk/atlas-desk-power-plants.png  # social preview image
 summary: "A free, open-source desktop GIS with geoprocessing, satellite imagery AI and live open-source intelligence feeds, released for the #30DayMapChallenge."
 description: "A free, open-source desktop GIS with geoprocessing, satellite imagery AI and live open-source intelligence feeds, released for the #30DayMapChallenge."
 featured: true

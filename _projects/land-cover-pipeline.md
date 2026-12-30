@@ -3,7 +3,8 @@ title: "Continental-Scale Land Cover Classification Pipeline"
 subtitle: "Current Development Project"
 date: 2025-04-01  # approximate, used for sort order only
 tags: [Machine Learning, "Land Cover & Soils"]
-thumbnail:  # no image yet: the card shows a generated placeholder
+thumbnail: images/thumbs/land-cover-pipeline.jpg
+image: images/land-cover-pipeline/super-resolution-land-cover-illustration.png  # social preview image
 summary: "A high-resolution land cover pipeline for continental-scale processing using Sentinel-2 super-resolution, DASK and AWS."
 description: "A high-resolution land cover pipeline for continental-scale processing using Sentinel-2 super-resolution, DASK and AWS."
 featured: false

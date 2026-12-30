@@ -3,7 +3,8 @@ title: "Custom ArcGIS Pro Tooling Development"
 subtitle: "R&D Project | Wiser Imagery Services"
 date: 2025-03-01  # approximate (Wiser Imagery Services)
 tags: [Software]
-thumbnail:  # no image yet: the card shows a generated placeholder
+thumbnail: images/thumbs/arcgis-pro-tooling.jpg
+image: images/arcgis-pro-tooling/contour-labeling-illustration.jpg  # social preview image
 summary: "ArcGIS Pro add-in tools that automate contour annotation and elevation labeling."
 description: "ArcGIS Pro add-in tools that automate contour annotation and elevation labeling."
 featured: false
