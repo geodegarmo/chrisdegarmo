@@ -71,3 +71,19 @@
   lat: 35.78
   lon: -78.64
   project: qgis-training-qc
+
+# March 2025 Carolinas wildfires (Sentinel-2 burn severity)
+- name: Black Cove Complex, NC
+  lat: 35.29
+  lon: -82.29
+  project: carolina-wildfire-burn-severity
+
+- name: Table Rock Complex, SC
+  lat: 35.06
+  lon: -82.70
+  project: carolina-wildfire-burn-severity
+
+- name: Covington Drive, Carolina Forest, SC
+  lat: 33.78
+  lon: -78.92
+  project: carolina-wildfire-burn-severity
