@@ -11,9 +11,9 @@
   lon: -82.30
   project: pisgah-helene-fuels
 
-- name: Eastern Cape, South Africa
-  lat: -32.3   # approximate province center
-  lon: 26.4
+- name: Vaal River area, South Africa
+  lat: -27.0   # approximate center of the card map
+  lon: 27.8
   project: ey-water-quality
 
 - name: Western NC

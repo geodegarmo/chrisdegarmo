@@ -3,6 +3,6 @@
 - **Pisgah National Forest:** 11-map Hurricane Helene blowdown and hazardous fuels analysis (lidar, Sentinel-2, Landsat thermal, NISAR, LANDFIRE) plus an ML landcover training-data pilot
 - **Atlas Desk:** released a free, open-source desktop GIS with imagery AI and live OSINT feeds for the #30DayMapChallenge
 - **CVPR 2026 BRIGHT Challenge:** instance-level building damage mapping with RGB + SAR fusion
-- **EY AI & Data Challenge 2026:** machine learning water quality prediction for South Africa's Eastern Cape, with a top-ten leaderboard submission
+- **EY AI & Data Challenge 2026:** machine learning water quality prediction across South Africa, including the Vaal River area, with a top-ten leaderboard submission
 - **Credentials:** M.S. Geospatial Technologies (University of Oklahoma, Dec 2025), FAA Part 107 Remote Pilot, GISP exam scheduled June 2027, FME training underway
 - **Community:** Treasurer, GPN Carolina Chapter; co-leading an AI-in-GIS readiness workshop for North Carolina government GIS programs
